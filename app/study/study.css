@@ -1,0 +1,12 @@
+/* STUDY page: matching steps, KIIP explainer, card actions */
+.st-steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.st-steps li { background: var(--card); border-radius: 20px; padding: 20px; box-shadow: 0 6px 20px rgba(11,42,58,.07); display: grid; gap: 6px; align-content: start; }
+.st-steps span { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 999px; color: #fff; font-weight: 800; background: linear-gradient(90deg, #FF6B57, #FFB547); }
+.st-steps b { font-size: 18px; }
+.st-steps p { margin: 0; color: var(--mute); }
+.st-kiip { margin: 14px 0 6px; padding: 16px 18px; border-radius: 18px; background: var(--sky); border-left: 5px solid #19B6B2; }
+.st-kiip p { margin: 6px 0 0; }
+.st-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.st-acts .btn { font-size: 14px; }
+.inq select { width: 100%; }
+@media (max-width: 760px) { .st-steps { grid-template-columns: minmax(0, 1fr); } }

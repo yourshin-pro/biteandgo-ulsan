@@ -47,3 +47,6 @@
 .tour-hero::before { background: radial-gradient(90% 90% at 0% 100%, rgba(255,107,87,.28), rgba(255,107,87,0) 60%), linear-gradient(90deg, rgba(11,42,58,.92), rgba(11,42,58,.55) 60%, rgba(11,42,58,.18)); }
 
 @media (prefers-reduced-motion: reduce) { .home .h-hero > img, .home .h-hero > img.on { transition: opacity .3s; transform: none; } }
+
+/* Home STUDY band: cream card with a teal edge */
+.home .h-study { background: var(--sky); border-left: 6px solid #19B6B2; }

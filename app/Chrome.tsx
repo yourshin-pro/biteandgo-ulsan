@@ -13,6 +13,13 @@ import './extra.css';
 import './brand.css';
 import './ulsan.css';
 
+// Book icon for the STUDY tab (Korean classes).
+function StudyIcon() {
+  return (
+    <svg width={22} height={22} viewBox="0 0 32 32" aria-hidden="true"><path d="M4 7c4-1.6 8-1.6 12 1v19c-4-2.6-8-2.6-12-1z" fill="#19B6B2" /><path d="M28 7c-4-1.6-8-1.6-12 1v19c4-2.6 8-2.6 12-1z" fill="#FF6B57" /><path d="M16 8v19" stroke="#fff" strokeWidth="1.4" /></svg>
+  );
+}
+
 // Suitcase icon for the LOCAL tab (travel essentials and places to visit).
 function LocalIcon() {
   return (
@@ -40,6 +47,7 @@ export function Header({ lang, setLang }: { lang: Lang; setLang: (l: Lang) => vo
     { href: '/tours', k: 'tour' as const, label: sv.tour[0], on: path.startsWith('/tours') },
     { href: '/ride', k: 'ride' as const, label: sv.ride[0], on: path.startsWith('/ride') },
     { href: '/local', k: 'local' as const, label: n.local, on: path.startsWith('/local') },
+    { href: '/study', k: 'study' as const, label: 'STUDY', on: path.startsWith('/study') },
   ];
   return (
     <header className="top">
@@ -52,13 +60,14 @@ export function Header({ lang, setLang }: { lang: Lang; setLang: (l: Lang) => vo
         <Link href="/stay" scroll={true} onClick={toTop('/stay')}>{t.nav.stay}</Link>
         <Link href="/ride" scroll={true} onClick={toTop('/ride')}>{n.ride}</Link>
         <Link href="/local" scroll={true} onClick={toTop('/local')}>{n.local}</Link>
+        <Link href="/study" scroll={true} onClick={toTop('/study')}>STUDY</Link>
         <Link href="/#ai">{t.nav.ai}</Link>
         <Link href="/partners" className="muted" onClick={toTop('/partners')}>{t.nav.partners}</Link>
       </nav>
       <nav className="tabbar" aria-label="Quick" style={{ gridTemplateColumns: `repeat(${tabs.length}, 1fr)` }}>
         {tabs.map((x) => (
           <Link key={x.k} href={x.href} onClick={toTop(x.href)} aria-current={x.on ? 'page' : undefined}>
-            {x.k === 'local' ? <LocalIcon /> : <SvcIcon k={x.k} size={22} />}
+            {x.k === 'local' ? <LocalIcon /> : x.k === 'study' ? <StudyIcon /> : <SvcIcon k={x.k} size={22} />}
             <span>{x.label}</span>
           </Link>
         ))}

@@ -8,8 +8,9 @@ import { stayKinds, stays } from '../stays';
 import { tourAreas, tourCats, tours } from '../tours-all';
 import { spotAreas, spots } from '../spots-all';
 import { rideCats, rides } from '../rides';
+import { studies, studyAreas, studyCats } from '../study';
 
-export type Kind = 'bite' | 'stay' | 'tour' | 'spot' | 'event' | 'ride' | 'shop' | 'pass';
+export type Kind = 'bite' | 'stay' | 'tour' | 'spot' | 'event' | 'ride' | 'shop' | 'pass' | 'study';
 export type ActKind = 'ask' | 'reserve' | 'buy' | 'call';
 
 type Doc = {
@@ -67,6 +68,7 @@ const kindWord: Record<Kind, string> = {
   spot: 'sight attraction place visit 명소 관광지 観光 名所 景点',
   event: 'festival event 축제 행사 イベント 祭り 节日 活动',
   ride: 'transport getting around 교통 이동 交通',
+  study: 'study learn korean language school course class 한국어 어학당 어학연수 공부 수업 韓国語 語学堂 留学 韩语 语学堂 留学 学习',
   shop: 'shop gift souvenir 쇼핑 선물 기념품 お土産 ギフト 礼物 纪念品',
   pass: 'metro subway pass ticket 지하철 패스 정기권 地下鉄 パス 地铁 通票',
 };
@@ -101,6 +103,13 @@ function build(): Doc[] {
     kind: 'ride', id: r.id, title: r.name, sub: rideCats[r.cat], blurb: cut(r.sum), img: img(r.img), href: `/ride#${r.id}`,
     extra: `${all(r.board, r.fare, r.hours, r.tip, ...r.steps)} ${r.place ?? ''} ${r.cat} ${kindWord.ride}`,
   }));
+  for (const x of studies) out.push(mk({
+    kind: 'study', id: x.id, title: x.name,
+    sub: t4(`${tx(studyCats[x.cat], 'en')} · ${tx(studyAreas[x.area], 'en')}`, `${tx(studyCats[x.cat], 'ko')} · ${tx(studyAreas[x.area], 'ko')}`, `${tx(studyCats[x.cat], 'ja')} · ${tx(studyAreas[x.area], 'ja')}`, `${tx(studyCats[x.cat], 'zh')} · ${tx(studyAreas[x.area], 'zh')}`),
+    blurb: cut(x.sum), img: img(x.img), href: `/study#${x.id}`, price: x.feeKrw,
+    act: { kind: 'ask', href: `/study?ask=${x.id}` },
+    extra: `${all(x.who, x.length, x.fee)} ${x.ko} ${x.addr} ${x.cat} ${kindWord.study}`,
+  }));
   return out;
 }
 
@@ -116,6 +125,7 @@ const intents: Record<Kind, string[]> = {
   event: ['festival', 'event', 'show', 'concert', 'christmas', 'fireworks', 'drone', 'light', '축제', '행사', '공연', '크리스마스', '불꽃', '드론', '빛', 'イベント', '祭', 'フェス', 'クリスマス', '花火', '节', '活动', '演出', '圣诞', '烟花'],
   ride: ['taxi', 'bus', 'airport', 'train', 'ktx', 'transport', 'get to', 'how to go', 'getting around', 'tmoney', 't-money', '택시', '버스', '공항', '기차', '교통', '가는 법', '가는법', '티머니', 'タクシー', 'バス', '空港', '電車', '交通', '行き方', '出租车', '巴士', '公交', '机场', '火车', '怎么去'],
   shop: ['gift', 'souvenir', 'shop', 'buy', 'shopping', 'esim', 'sim', 'snack', 'cosmetic', '선물', '기념품', '쇼핑', '구매', '유심', '이심', '과자', '화장품', 'お土産', 'ギフト', '買', 'ショッピング', 'コスメ', '礼物', '纪念品', '购物', '买', '化妆品'],
+  study: ['study', 'learn korean', 'korean class', 'korean course', 'language school', 'language course', 'topik', 'kiip', '한국어', '어학당', '어학연수', '한국어 공부', '한국어 수업', '사회통합', '韓国語', '語学堂', '語学留学', '韩语', '语学堂', '语言学校', '学韩语'],
   pass: ['metro', 'subway', 'pass', '지하철', '도시철도', '패스', '정기권', '1일권', '3일권', '地下鉄', 'パス', '一日券', '地铁', '通票', '日票'],
 };
 

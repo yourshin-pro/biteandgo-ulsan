@@ -40,6 +40,13 @@ const areaNote = {
   zh: '选择一个街区，即可查看那里值得一去的景点。',
 };
 
+const studyHome = {
+  en: { t: 'Learn Korean in Ulsan', d: 'University courses, summer programs and free classes for residents, compared in one place. Tell us your plan and we’ll match you with a school.', cta: 'See Korean courses' },
+  ko: { t: '울산에서 한국어 배우기', d: '대학 어학당, 여름 단기 연수, 체류 외국인 무료 수업까지 한곳에서 비교해요. 계획을 알려 주시면 맞는 학교를 찾아 드려요.', cta: '한국어 과정 보기' },
+  ja: { t: '蔚山で韓国語を学ぶ', d: '大学の語学堂、夏の短期研修、在留外国人向けの無料クラスをまとめて比較。計画を教えてくだされば合う学校をご紹介します。', cta: '韓国語コースを見る' },
+  zh: { t: '在蔚山学韩语', d: '大学语学堂、夏季短期项目和面向在韩居民的免费课程，一页比较。告诉我们你的计划，我们帮你匹配学校。', cta: '查看韩语课程' },
+};
+
 const areaAll = { en: 'See all of LOCAL', ko: 'LOCAL 전체 보기', ja: 'LOCALをすべて見る', zh: '查看全部 LOCAL' };
 
 export default function HomePage() {
@@ -96,6 +103,7 @@ export default function HomePage() {
             <span>{sv.more}</span>
             <Link href="/bite#phrases">🗣 {h2.quick.phrases}</Link>
             <Link href="/local">🧳 {h2.quick.local}</Link>
+            <Link href="/study">📚 STUDY</Link>
             <a href="#top" onClick={(e) => { e.preventDefault(); askGoAI(''); }}>✨ {h2.quick.ai}</a>
             <Link href="/help">💬 {h2.quick.help}</Link>
           </div>
@@ -141,6 +149,17 @@ export default function HomePage() {
               <li key={x.k}><span>0{i + 1}</span><b>{x.k}</b><p>{x.v}</p></li>
             ))}
           </ul>
+        </section>
+
+        <section className="h-band" id="study">
+          <div className="h-partner h-study">
+            <div>
+              <p className="h-kick">📚 STUDY</p>
+              <h2>{studyHome[lang].t}</h2>
+              <p>{studyHome[lang].d}</p>
+            </div>
+            <Link className="btn go" href="/study">{studyHome[lang].cta}</Link>
+          </div>
         </section>
 
         <section className="h-band" id="partners">
