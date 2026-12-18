@@ -13,6 +13,8 @@ import { studyCats, type StudyCat } from './study';
 import { evAreas, evCopy, evDates, evStatus, homeEvents } from './events';
 import { useToday } from './events/useToday';
 import './events/events.css';
+import { sc } from './shop/copy';
+import './shop/shop.css';
 import { SvcIcon, Wave, svc, tagline } from './brand';
 import './home.css';
 
@@ -43,6 +45,13 @@ const areaNote = {
   ja: 'エリアを選ぶと、その地域の見どころへ移動します。',
   zh: '选择一个街区，即可查看那里值得一去的景点。',
 };
+
+// Travel mini shop menu (under the study cards): one card per shop section.
+const shopCards = [
+  { k: 'gift' as const, icon: '🎁', img: 'photo-1659844786614-31ddc78d1840' },
+  { k: 'help' as const, icon: '🛍️', img: 'photo-1773903447504-7408156f5502' },
+  { k: 'pre' as const, icon: '✈️', img: 'photo-1761198935322-1e8aa8da36cc' },
+];
 
 const studyHome = {
   en: { t: 'Learn Korean in Ulsan', d: 'University courses, summer programs and low-cost classes for residents, compared in one place. Tell us your plan and we’ll match you with a school.', cta: 'See all courses' },
@@ -179,6 +188,25 @@ export default function HomePage() {
                 <img src={photo(x.img, 600)} alt="" loading="lazy" />
                 <b>{x.icon} {tx(studyCats[x.k], lang)}</b>
                 <span>{x.d[lang]}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <section className="h-band h-shop" id="shop">
+          <h2>
+            <Link href="/shop" style={{ color: 'inherit', textDecoration: 'none' }}>
+              {sc[lang].homeT}{' '}
+              <span style={{ fontSize: '.6em', fontWeight: 700, color: 'var(--coral, #FF6B57)', whiteSpace: 'nowrap', verticalAlign: 'middle' }}>{sc[lang].homeAll} →</span>
+            </Link>
+          </h2>
+          <p className="note" style={{ marginTop: -12 }}>{sc[lang].homeNote}</p>
+          <div className="h-areas">
+            {shopCards.map((x) => (
+              <Link key={x.k} className="h-area" href={`/shop#${x.k}`}>
+                <img src={photo(x.img, 600)} alt="" loading="lazy" />
+                <b>{x.icon} {sc[lang].tabs[x.k].t}</b>
+                <span>{sc[lang].tabs[x.k].d}</span>
               </Link>
             ))}
           </div>
