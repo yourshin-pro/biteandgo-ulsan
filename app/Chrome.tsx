@@ -11,6 +11,7 @@ import './tours.css';
 import './base.css';
 import './extra.css';
 import './brand.css';
+import './ulsan.css';
 
 // Suitcase icon for the LOCAL tab (travel essentials and places to visit).
 function LocalIcon() {

@@ -16,7 +16,7 @@ import './home.css';
 // Hero slideshow: Ulsan landmarks (Unsplash photos).
 const slides: { img: string; src?: string; name: Record<'en' | 'ko' | 'ja' | 'zh', string> }[] = [
   { img: photos.hero, name: { en: 'Daewangam Park, Dong-gu', ko: '대왕암공원', ja: '大王岩公園', zh: '大王岩公园' } },
-  { img: 'photo-1696534375967-d14c87272132', name: { en: 'Taehwagang National Garden', ko: '태화강 국가정원', ja: '太和江国家庭園', zh: '太和江国家庭园' } },
+  { img: 'photo-1780480773383-508768e0e6c1', name: { en: 'Golden hour bike ride, Ulsan', ko: '노을 지는 울산 자전거길', ja: '夕暮れの蔚山サイクリング', zh: '蔚山黄昏骑行' } },
   { img: 'photo-1722138125260-bd73fc1baca0', name: { en: 'Simni Bamboo Forest', ko: '태화강 십리대숲', ja: '十里竹林', zh: '十里竹林' } },
   { img: 'photo-1767942732486-0e15bd9a5818', name: { en: 'Ganwoljae silver grass, Yeongnam Alps', ko: '영남알프스 간월재 억새', ja: '嶺南アルプス・肝月峠のススキ', zh: '岭南阿尔卑斯肝月岭芒草' } },
   { img: 'photo-1444356751607-31f0fd2714f1', name: { en: 'Ganjeolgot sunrise', ko: '간절곶 해맞이', ja: '艮絶串の日の出', zh: '艮绝串日出' } },

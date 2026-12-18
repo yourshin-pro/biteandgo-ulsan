@@ -13,7 +13,7 @@ const en = {
   hero: {
     kicker: 'Ulsan · 울산 · 蔚山',
     title: ['Ulsan,', 'the local way.'],
-    lead: 'Whales, bamboo forests and the first sunrise on the mainland. Eat Eonyang bulgogi, walk the Daewangam coast and book local tours, all in your language.',
+    lead: 'Watch whales off Jangsaengpo, walk the bamboo forest on the Taehwa River and catch mainland Korea’s first sunrise at Ganjeolgot. Menus, maps and bookings in English, Korean, Japanese and Chinese.',
     tabs: { bite: 'Eat', go: 'Do', stay: 'Stay' },
     placeholder: { bite: 'Eonyang bulgogi, snow crab, night market…', go: 'Whale cruise, Alps hike, petroglyphs…', stay: 'Samsan, Ilsan Beach, KTX Ulsan…' },
     search: 'Go',
@@ -53,7 +53,7 @@ const ko: Dict = {
   hero: {
     kicker: 'Ulsan · 울산 · 蔚山',
     title: ['울산을,', '현지인처럼.'],
-    lead: '고래와 대숲, 육지에서 가장 먼저 뜨는 해. 언양불고기를 먹고, 대왕암 해안을 걷고, 현지 투어를 예약해요. 모두 내 언어로.',
+    lead: '장생포 앞바다에서 고래를 보고, 태화강 십리대숲을 걷고, 간절곶에서 육지 첫 해돋이를 맞아요. 맛집·지도·예약은 영어, 일본어, 중국어로도 볼 수 있어요.',
     tabs: { bite: '먹기', go: '놀기', stay: '자기' },
     placeholder: { bite: '언양불고기, 대게, 야시장…', go: '고래바다여행선, 영남알프스, 암각화…', stay: '삼산, 일산해수욕장, KTX울산역…' },
     search: '찾기',
@@ -91,7 +91,7 @@ const ja: Dict = {
   hero: {
     kicker: 'Ulsan · 울산 · 蔚山',
     title: ['蔚山を、', '地元流に。'],
-    lead: 'クジラと竹林、本土で一番早い日の出。彦陽プルコギを食べ、大王岩の海岸を歩き、地元のツアーを予約。すべてあなたの言語で。',
+    lead: '長生浦の沖でクジラを見て、太和江の十里竹林を歩き、艮絶串で本土一番の日の出を迎える。お店・地図・予約は日本語、英語、中国語でも。',
     tabs: { bite: '食べる', go: '遊ぶ', stay: '泊まる' },
     placeholder: { bite: '彦陽プルコギ、ズワイガニ、夜市…', go: 'クジラ観察船、アルプス、岩刻画…', stay: '三山、日山海水浴場、KTX蔚山駅…' },
     search: '検索',
@@ -129,7 +129,7 @@ const zh: Dict = {
   hero: {
     kicker: 'Ulsan · 울산 · 蔚山',
     title: ['蔚山,', '像本地人一样玩。'],
-    lead: '鲸鱼、竹林和本土最早的日出。吃彦阳烤肉，走大王岩海岸，预订本地行程，全部用你的语言。',
+    lead: '在长生浦海上看鲸鱼，走太和江十里竹林，在艮绝串迎接韩国本土第一缕日出。餐厅、地图和预订都有中文、英文和日文版。',
     tabs: { bite: '吃', go: '玩', stay: '住' },
     placeholder: { bite: '彦阳烤肉、雪蟹、夜市…', go: '观鲸游船、阿尔卑斯、岩画…', stay: '三山、日山海滩、KTX蔚山站…' },
     search: '搜索',
