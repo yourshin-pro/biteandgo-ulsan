@@ -1,0 +1,22 @@
+/* "Say it in Korean" box (SayIt.tsx) */
+.sayit { display: grid; gap: 12px; background: var(--card, #fff); border: 1.5px solid var(--line); border-radius: 22px; padding: 18px; margin: 4px 0 22px; box-shadow: 0 6px 22px rgba(35,35,35,.06); }
+.sayit-h h3 { margin: 0 0 4px; font-size: 20px; }
+.sayit-h .note { margin: 0; }
+.sayit-src { justify-self: start; }
+.sayit-row { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: stretch; }
+.sayit-row textarea { font: inherit; font-size: 16px; border: 1.5px solid var(--line); border-radius: 16px; padding: 12px 14px; resize: vertical; min-height: 52px; background: #fff; color: var(--ink); }
+.sayit-row textarea:focus { outline: 2px solid #19B6B2; outline-offset: 1px; }
+.sayit-row .btn { white-space: nowrap; align-self: stretch; display: inline-flex; align-items: center; justify-content: center; }
+.sayit-row .btn:disabled { opacity: .55; cursor: default; }
+.sayit-mic { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 999px; padding: 0 18px; min-height: 52px; background: #19B6B2; color: #fff; font: inherit; font-weight: 800; cursor: pointer; }
+.sayit-mic.on { background: #FF6B57; animation: sayit-pulse 1.2s ease-in-out infinite; }
+.sayit-mic.off { background: #9aa3a3; }
+@keyframes sayit-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,107,87,.45); } 50% { box-shadow: 0 0 0 10px rgba(255,107,87,0); } }
+.sayit-msg { margin: 0; background: #FFF4E6; border-radius: 12px; padding: 10px 14px; font-size: 14px; color: var(--ink); }
+.sayit-by { margin: 0; font-size: 12px; color: var(--mute); }
+@media (max-width: 640px) {
+  .sayit-row { grid-template-columns: 1fr; }
+  .sayit-mic { justify-content: center; min-height: 56px; font-size: 17px; }
+  .sayit-row .btn { min-height: 50px; }
+}
+@media (prefers-reduced-motion: reduce) { .sayit-mic.on { animation: none; } }

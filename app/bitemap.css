@@ -1,0 +1,21 @@
+/* Naver map + "Open in Naver Map" buttons */
+.bm { margin: 14px 0 6px; border-radius: 18px; overflow: hidden; border: 1px solid rgba(35,35,35,.08); box-shadow: 0 6px 22px rgba(35,35,35,.08); }
+.bm-map { position: relative; width: 100%; height: clamp(300px, 52vh, 460px); background: #eef3f2; }
+.bm-single .bm-map { height: 260px; }
+.bm-loading { position: absolute; inset: 0; display: grid; place-items: center; color: #777; font-size: .9rem; }
+.bm-pin { width: 28px; height: 34px; position: relative; }
+.bm-pin i { position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #FF6B57; border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.3); box-sizing: border-box; }
+.bm-pin span { position: absolute; left: 9px; top: 9px; width: 10px; height: 10px; border-radius: 50%; background: #fff; }
+.bm-info { background: #fff; border-radius: 12px; padding: 10px 12px; box-shadow: 0 6px 20px rgba(0,0,0,.18); min-width: 170px; max-width: 240px; font-family: Pretendard, sans-serif; }
+.bm-info b { display: block; font-size: .95rem; color: #232323; }
+.bm-info small { display: block; color: #777; font-size: .78rem; margin-top: 2px; }
+.bm-info p { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 0; }
+.bm-info a { color: #19B6B2; font-weight: 700; font-size: .82rem; text-decoration: none; }
+.bm-fail { margin: 10px 0; }
+.map-head { margin-top: 18px; }
+.map-head h2 { margin: 0 0 4px; font-size: clamp(1.2rem, 2.6vw, 1.5rem); }
+.naver-btn { display: inline-flex; align-items: center; gap: 4px; color: #03A94D; border-color: #03A94D; }
+.koname .naver-link { display: inline-block; margin-left: 10px; color: #03A94D; font-weight: 700; text-decoration: none; }
+.prog { margin: 10px 0 4px; padding: 10px 12px; border-radius: 12px; background: var(--cream, #FFF4E6); }
+.prog small { display: block; font-weight: 700; color: var(--coral, #FF6B57); margin-bottom: 4px; }
+.prog ol { margin: 0; padding-left: 1.2em; display: grid; gap: 3px; font-size: .9rem; }

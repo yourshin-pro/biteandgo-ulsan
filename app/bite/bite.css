@@ -1,0 +1,10 @@
+/* BITE 100: area filter + grouped sections */
+.bite-count { margin: 0 0 10px; }
+.bite-filters { display: grid; gap: 10px; justify-content: stretch; scroll-margin-top: 84px; }
+.bite-filters .seg { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+.bite-filters .seg::-webkit-scrollbar { display: none; }
+.bite-filters .seg button { flex: 0 0 auto; white-space: nowrap; }
+.zone-seg button[aria-pressed='true'] { background: var(--teal, #19B6B2); border-color: var(--teal, #19B6B2); }
+.zone-group { margin-top: 34px; scroll-margin-top: 84px; }
+.zone-h { display: flex; align-items: baseline; gap: 10px; margin: 0 0 14px; padding-bottom: 10px; border-bottom: 2px solid var(--coral, #FF6B57); font-size: clamp(1.3rem, 3vw, 1.7rem); }
+.zone-h small { font-size: .85rem; font-weight: 600; color: var(--muted, #777); }

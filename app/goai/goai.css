@@ -1,0 +1,57 @@
+/* GO AI: hero search box + answer panel */
+.home .gai-form .h-field { padding-left: 8px; }
+.gai-badge { flex: none; background: linear-gradient(135deg, #FF6B57, #19B6B2); color: #fff; font-weight: 800; font-size: 13px; letter-spacing: .02em; border-radius: 999px; padding: 8px 12px; white-space: nowrap; }
+.gai-form .h-field input::placeholder { color: #8d847e; text-overflow: ellipsis; }
+.gai-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.gai-chips button { border: 1.5px solid rgba(255,255,255,.4); background: rgba(255,255,255,.12); color: #fff; border-radius: 999px; padding: 6px 12px; min-height: 36px; font: inherit; font-size: 14px; cursor: pointer; }
+.gai-chips button:hover { background: rgba(255,255,255,.25); }
+@media (max-width: 560px) {
+  .gai-badge { padding: 7px 9px; font-size: 12px; }
+  .gai-form .h-field input { padding: 0 6px; font-size: 15px; }
+  .gai-form .h-field .btn { padding: 0 12px; }
+}
+
+.gai-back { position: fixed; inset: 0; z-index: 1000; background: rgba(20,16,14,.55); display: flex; justify-content: center; align-items: flex-end; }
+@media (min-width: 760px) { .gai-back { align-items: center; padding: 24px; } }
+.gai-panel { background: #FFF9F2; color: #232323; width: min(760px, 100%); height: min(88dvh, 860px); border-radius: 22px 22px 0 0; display: grid; grid-template-rows: auto 1fr auto auto; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+@media (min-width: 760px) { .gai-panel { border-radius: 22px; } }
+.gai-panel header { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; border-bottom: 1px solid #efe3d6; }
+.gai-panel header b { font-size: 18px; font-weight: 900; background: linear-gradient(135deg, #FF6B57, #19B6B2); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.gai-panel header span { display: flex; gap: 8px; align-items: center; }
+.gai-link { border: 0; background: none; color: #d4513f; font: inherit; font-weight: 700; cursor: pointer; }
+.gai-x { border: 0; background: #f1e6da; color: #232323; width: 36px; height: 36px; border-radius: 50%; font-size: 22px; line-height: 1; cursor: pointer; }
+.gai-body { overflow-y: auto; padding: 16px 18px; display: grid; gap: 18px; align-content: start; overscroll-behavior: contain; }
+.gai-empty p { font-weight: 700; margin-bottom: 10px; }
+.gai-empty .gai-chips button, .gai-panel .gai-chips button { border-color: #f0c7bd; background: #fff; color: #232323; }
+.gai-turn { display: grid; gap: 10px; }
+.gai-me { justify-self: end; background: #232323; color: #fff; padding: 10px 14px; border-radius: 16px 16px 4px 16px; max-width: 85%; }
+.gai-bot { background: #fff; border: 1px solid #efe3d6; border-radius: 16px 16px 16px 4px; padding: 12px 14px; display: grid; gap: 10px; }
+.gai-bot p { line-height: 1.55; white-space: pre-line; }
+.gai-bot.wait { color: #8d847e; animation: gai-pulse 1.2s ease-in-out infinite; }
+.gai-bot.err { color: #c0392b; }
+@keyframes gai-pulse { 50% { opacity: .45; } }
+.gai-src { font-weight: 800; font-size: 12px; color: #19B6B2; letter-spacing: .02em; }
+.gai-cards { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(230px, 260px); gap: 10px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
+.gai-card { scroll-snap-align: start; background: #FFF9F2; border: 1px solid #efe3d6; border-radius: 14px; overflow: hidden; display: grid; grid-template-rows: 120px 1fr; }
+.gai-img { position: relative; display: block; }
+.gai-img img { width: 100%; height: 120px; object-fit: cover; display: block; }
+.gai-img i { position: absolute; left: 8px; top: 8px; background: rgba(35,35,35,.82); color: #fff; font-style: normal; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px; }
+.gai-card > div { padding: 10px 12px 12px; display: grid; gap: 4px; align-content: start; }
+.gai-card a { color: inherit; text-decoration: none; }
+.gai-card b { font-size: 15px; line-height: 1.3; }
+.gai-card small { color: #7d736c; font-size: 12.5px; }
+.gai-card em { font-style: normal; font-weight: 800; color: #d4513f; font-size: 14px; }
+.gai-acts { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+.gai-acts .btn { min-height: 36px; padding: 0 12px; font-size: 13px; display: inline-flex; align-items: center; }
+.gai-web { border-top: 1px dashed #efe3d6; padding-top: 10px; display: grid; gap: 6px; }
+.gai-web small { font-weight: 800; color: #19B6B2; font-size: 12px; }
+.gai-web a, .gai-links a { color: #d4513f; font-weight: 700; }
+.gai-srcs { display: flex; gap: 10px; flex-wrap: wrap; font-size: 12px; }
+.gai-links { display: flex; gap: 10px; flex-wrap: wrap; align-items: baseline; font-size: 13px; }
+.gai-links small { color: #7d736c; }
+.gai-foot { display: flex; gap: 8px; padding: 10px 14px; border-top: 1px solid #efe3d6; background: #fff; }
+.gai-foot input { flex: 1; border: 1.5px solid #efe3d6; border-radius: 999px; padding: 0 16px; min-height: 44px; font: inherit; font-size: 16px; outline: 0; color: #232323; background: #fff; }
+.gai-foot input:focus { border-color: #FF6B57; }
+.gai-note { font-size: 11.5px; color: #8d847e; text-align: center; padding: 0 12px calc(8px + env(safe-area-inset-bottom)); background: #fff; }
+.h-prompts button { border: 1.5px solid rgba(255,255,255,.3); background: transparent; color: inherit; border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.h-prompts button:hover { border-color: #FF6B57; }

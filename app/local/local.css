@@ -1,0 +1,18 @@
+/* LOCAL page: emergency numbers as one bold row of three tap-to-call tiles. */
+.sos-band { padding-top: clamp(28px, 4vw, 48px); padding-bottom: clamp(20px, 3vw, 32px); }
+.sos { background: linear-gradient(135deg, #FF6B57 0%, #E8462F 100%); color: #fff; border-radius: 28px; padding: clamp(20px, 3.4vw, 36px); box-shadow: 0 18px 40px rgba(232, 70, 47, .28); }
+.sos-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: clamp(14px, 2.4vw, 24px); }
+.sos-head p { margin: 0; font-weight: 800; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+.sos-head h2 { margin: 4px 0 0; color: #fff; font-size: clamp(26px, 4.4vw, 44px); line-height: 1.1; font-weight: 900; letter-spacing: -.02em; }
+.sos-head span { font-size: 14px; font-weight: 700; background: rgba(255, 255, 255, .18); border-radius: 999px; padding: 6px 12px; }
+.sos-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(8px, 1.6vw, 16px); }
+.sos-tile { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; background: #fff; color: #2B2523; text-decoration: none; border-radius: 20px; padding: clamp(12px, 2vw, 22px) 6px; transition: transform .15s ease, box-shadow .15s ease; }
+.sos-tile:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(0, 0, 0, .18); }
+.sos-tile .ic { font-size: clamp(22px, 3vw, 30px); line-height: 1; }
+.sos-tile b { font-size: clamp(30px, 7vw, 60px); line-height: 1; font-weight: 900; letter-spacing: -.03em; color: #E8462F; font-variant-numeric: tabular-nums; }
+.sos-tile strong { font-size: clamp(12px, 1.6vw, 16px); font-weight: 800; line-height: 1.25; word-break: keep-all; overflow-wrap: anywhere; }
+.sos-tile small { font-size: 13px; color: #6b5f5a; line-height: 1.4; max-width: 30ch; word-break: keep-all; }
+.sos-tile i { font-style: normal; margin-top: 6px; font-size: 13px; font-weight: 800; color: #fff; background: #2B2523; border-radius: 999px; padding: 5px 12px; }
+@media (max-width: 640px) { .sos-tile small { display: none; } .sos-tile i { font-size: 11px; padding: 4px 9px; } .sos-head span { display: none; } }
+/* Anchor links (home neighbourhood cards) land below the sticky header. */
+.sp-area, #spots { scroll-margin-top: 80px; }
