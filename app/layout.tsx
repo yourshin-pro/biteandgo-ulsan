@@ -4,7 +4,7 @@ import InstallApp from './InstallApp';
 
 export const metadata: Metadata = {
   title: 'BITE & GO Ulsan · 울산 로컬 여행',
-  description: 'Ulsan local travel in your language: 30 local restaurants, 30 places to visit, 20 stays, tours, rides and GO AI.',
+  description: 'Ulsan local travel in your language: 44 local restaurants, 46 places to visit, 25 stays, tours, rides and GO AI.',
   metadataBase: new URL('https://ulsan.biteandgo.kr'),
   alternates: { canonical: './' },
   // Link preview (KakaoTalk, LINE, iMessage, social): Daewangam Park coast (Unsplash).

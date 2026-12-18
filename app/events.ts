@@ -1,5 +1,5 @@
 // Ulsan festivals and events (checked 18 Dec 2026), from the district tourism sites Shin listed
-// (Jung-gu, Nam-gu, Dong-gu, Buk-gu) plus local news for this winter's dates. The wording is our own.
+// (Jung-gu, Nam-gu, Dong-gu, Buk-gu, Ulju-gun) plus local news for this winter's dates. The wording is our own.
 // Photos are Unsplash mood images of Ulsan places, not event photos.
 import type { Lang } from './i18n';
 import type { T4 } from './tx';
@@ -109,6 +109,25 @@ export const events: UlsanEvent[] = [
     src: 'http://www.surprisenews.kr/news/articleView.html?idxno=734115',
   },
   {
+    id: 'ganjeolgot-night-lights', area: 'ulju', start: '2026-12-11', end: '2027-01-17', icon: '☁️',
+    img: 'photo-1444356751607-31f0fd2714f1',
+    title: L(['Ganjeolgot winter night-light exhibition', '간절곶 겨울 야간경관전시', '艮絶串 冬の夜間ライト展示', '艮绝串冬季夜间灯光展']),
+    place: L(['Ganjeolgot Park, Seosaeng-myeon, Ulju-gun', '울주군 서생면 간절곶공원', '蔚州郡 西生面 艮絶串公園', '蔚州郡西生面艮绝串公园']),
+    ko: '간절곶공원',
+    hours: L(['Evenings after sunset', '해 진 뒤 저녁', '日没後の夜', '日落后的夜晚']),
+    sum: L(['Cloud-themed light art fills the grassy cape after dark, running through the New Year sunrise festival until mid-January. Free to walk around.',
+      '구름을 주제로 한 빛 작품이 해 진 뒤 간절곶 잔디 언덕을 채워요. 해맞이 축제를 지나 1월 중순까지 이어지고, 자유롭게 둘러볼 수 있어요.',
+      '雲をテーマにした光のアートが、日没後の艮絶串の芝生の丘を彩ります。初日の出祭りをはさんで1月中旬まで。自由に見て回れます。',
+      '以云为主题的灯光艺术在日落后点亮艮绝串草坡，跨过迎日出节一直持续到1月中旬，可自由参观。']),
+    prog: [
+      L(['Cloud and light installations on the cape', '곶 위 구름·빛 설치 작품', '岬の上の雲と光のインスタレーション', '海角上的云与光装置']),
+      L(['Night walk past the lighthouse and giant postbox', '등대·대형 우체통 야간 산책', '灯台と巨大ポストの夜散歩', '经过灯塔和巨型邮筒的夜间散步']),
+    ],
+    tip: L(['The cape is windy and cold at night. Pair it with dinner at the straw-fire eel shops on the coast road.', '밤 바닷바람이 세고 추워요. 해안길 짚불곰장어집 저녁과 묶어 보세요.', '夜は海風が強く寒いです。海岸道路の藁焼きヌタウナギの夕食と組み合わせて。', '夜里海风大很冷，可以和海岸路上的稻草烤盲鳗晚餐一起安排。']),
+    src: 'https://www.instagram.com/p/DgpEsCREjS9/',
+    site: 'https://www.ulju.ulsan.kr/tour/dashboard',
+  },
+  {
     id: 'ganjeolgot-sunrise', area: 'ulju', start: '2026-12-31', end: '2027-01-01', icon: '🌅',
     img: 'photo-1444356751607-31f0fd2714f1',
     title: L(['2027 Ganjeolgot Sunrise Festival', '2027 간절곶 해맞이 축제', '2027 艮絶串 初日の出祭り', '2027艮绝串迎日出节']),
@@ -150,6 +169,24 @@ export const events: UlsanEvent[] = [
 // Festivals that come back every year. Months are from the district tourism pages; exact 2027 dates aren't out yet.
 export type Annual = { id: string; area: EvArea; month: number; icon: string; title: T4; place: T4; d: T4; src: string };
 export const annual: Annual[] = [
+  { id: 'ulju-daeboreum', area: 'ulju', month: 2, icon: '🌕', src: 'https://www.ulju.ulsan.kr/tour/travel/travel/6',
+    title: L(['Ulju Full Moon Festival', '울주 달맞이 축제', '蔚州 月迎え祭り', '蔚州迎月节']), place: L(['Ulju-gun (venue announced each year)', '울주군 (장소는 매년 공지)', '蔚州郡（会場は毎年告知）', '蔚州郡（地点每年公布）']),
+    d: L(['On Jeongwol Daeboreum, the first full moon of the lunar year: a moon-house bonfire, wishes and folk games.', '음력 1월 15일 정월대보름. 달집태우기, 소원 빌기, 민속놀이.', '旧暦1月15日の小正月。タルチプ焼き、願い事、民俗遊び。', '农历正月十五元宵：烧月亮屋篝火、许愿和民俗游戏。']) },
+  { id: 'jakcheonjeong-cherry', area: 'ulju', month: 4, icon: '🌸', src: 'https://www.ulju.ulsan.kr/tour/dashboard',
+    title: L(['Jakcheonjeong Cherry Blossom Festival', '울주 작천정 벚꽃축제', '酌川亭 桜祭り', '酌川亭樱花节']), place: L(['Jakgwaecheon stream, Samnam-eup', '삼남읍 작괘천 일원', '三南邑 酌掛川一帯', '三南邑酌挂川一带']),
+    d: L(['Late March to early April: a long cherry tunnel along the rocky stream that flows down from the Alps.', '3월 말~4월 초, 영남알프스에서 내려오는 작괘천을 따라 길게 이어지는 벚꽃 터널.', '3月末〜4月初め、アルプスから流れる酌掛川沿いに長く続く桜のトンネル。', '3月底到4月初，沿着从阿尔卑斯流下的酌挂川延伸的长长樱花隧道。']) },
+  { id: 'daeunsan-azalea', area: 'ulju', month: 4, icon: '🌺', src: 'https://www.ulju.ulsan.kr/tour/travel/travel/6/71',
+    title: L(['Daeunsan Royal Azalea Festival', '대운산 철쭉제', '大雲山 ツツジ祭り', '大云山杜鹃节']), place: L(['Daeunsan, Onyang-eup', '온양읍 대운산', '温陽邑 大雲山', '温阳邑大云山']),
+    d: L(['Pink royal azaleas cover the ridge in late April. A gentle hike near Oegosan Onggi Village.', '4월 말 능선을 덮는 분홍 철쭉. 외고산 옹기마을 근처 가벼운 산행.', '4月末に稜線を覆うピンクのツツジ。外古山オンギ村近くの軽い登山。', '4月底粉色杜鹃铺满山脊，外古山瓮器村附近的轻松徒步。']) },
+  { id: 'onggi-festival', area: 'ulju', month: 5, icon: '🏺', src: 'https://www.ulju.ulsan.kr/tour/travel/travel/6/69',
+    title: L(['Ulsan Onggi Festival', '울산옹기축제', '蔚山オンギ祭り', '蔚山瓮器节']), place: L(['Oegosan Onggi Village, Onyang-eup', '온양읍 외고산 옹기마을', '温陽邑 外古山オンギ村', '温阳邑外古山瓮器村']),
+    d: L(['Make your own pot, watch master potters at the kilns and shop the jar village. Family-friendly.', '직접 옹기를 빚고, 장인의 가마를 구경하고, 옹기 장터를 둘러봐요. 가족 나들이에 좋아요.', '自分でオンギを作り、職人の窯を見学し、甕の市場をのぞいて。家族向け。', '亲手做瓮器、参观匠人窑炉、逛瓮器市集，适合全家。']) },
+  { id: 'mountain-film-festival', area: 'ulju', month: 9, icon: '🎬', src: 'https://www.ulju.ulsan.kr/tour/travel/travel/6/73',
+    title: L(['Ulsan Ulju Mountain Film Festival', '울산울주세계산악영화제', '蔚山蔚州世界山岳映画祭', '蔚山蔚州世界山岳电影节']), place: L(['Yeongnam Alps Welcome Center, Sangbuk-myeon', '상북면 영남알프스 복합웰컴센터', '上北面 嶺南アルプス複合ウェルカムセンター', '上北面岭南阿尔卑斯综合游客中心']),
+    d: L(['Korea’s international mountain film festival, with outdoor screenings at the foot of the Alps. Usually late September into October.', '국내 유일의 국제 산악영화제. 영남알프스 자락 야외 상영. 보통 9월 말~10월.', '韓国唯一の国際山岳映画祭。アルプスのふもとで野外上映。例年9月末〜10月。', '韩国唯一的国际山岳电影节，在阿尔卑斯山脚露天放映，通常9月底到10月。']) },
+  { id: 'bulgogi-festival', area: 'ulju', month: 10, icon: '🥩', src: 'https://www.ulju.ulsan.kr/tour/travel/travel/6/72',
+    title: L(['Eonyang–Bonggye Hanwoo Bulgogi Festival', '언양·봉계 한우불고기 축제', '彦陽・鳳溪 韓牛プルコギ祭り', '彦阳·凤溪韩牛烤肉节']), place: L(['Eonyang and Bonggye', '언양·봉계 일원', '彦陽・鳳溪一帯', '彦阳·凤溪一带']),
+    d: L(['The bulgogi towns celebrate their beef with grills, discounts and stage shows. A good weekend to eat your way through Eonyang.', '불고기 마을이 여는 한우 축제. 구이, 할인 판매, 공연. 언양을 먹으며 돌아보기 좋은 주말이에요.', 'プルコギの町の韓牛祭り。焼肉、割引販売、ステージ。彦陽を食べ歩く週末に。', '烤肉小镇的韩牛节：烤肉、优惠和舞台演出，适合周末边吃边逛彦阳。']) },
   { id: 'gunggeorang-cherry', area: 'nam', month: 4, icon: '🌸', src: 'http://www.ulsannamgu.go.kr/tour/board/tourFestival2/152798/view.do',
     title: L(['Gunggeorang Cherry Blossom Festival', '궁거랑 벚꽃 한마당', '宮ゴラン桜祭り', '宫巨朗樱花节']), place: L(['Mugeocheon stream, Samho-dong', '무거천 (삼호동)', '無去川（三湖洞）', '无去川（三湖洞）']),
     d: L(['About 400 cherry trees along 2.5 km of stream, paper lanterns on the water, a concert and food stalls.', '2.5km 하천길 벚나무 약 400그루, 물 위 한지 등, 음악회와 먹거리.', '2.5kmの川沿いに桜約400本、水上の韓紙灯籠、コンサートと屋台。', '2.5公里河道约400棵樱树、水上韩纸灯、音乐会和小吃。']) },
@@ -229,8 +266,8 @@ type EvCopy = {
   yearT: string; yearL: string;
 };
 export const evCopy: Record<Lang, EvCopy> = {
-  en: { kicker: 'Festivals & events', title: 'What’s on in Ulsan', lead: 'Snow in the old town, a light show in the bamboo forest and the first sunrise of 2027 at Ganjeolgot, plus the festivals that come back every year.', homeT: 'Right now in Ulsan', homeNote: 'Festivals and events on now or starting soon. Tap one for times, the place and how to get there.', all: 'All festivals & events', st: { any: 'All', on: 'On now', soon: 'Coming up', past: 'Finished' }, areaAll: 'All areas', count: (n) => `${n} festivals & events`, when: 'Dates', hours: 'Hours', where: 'Where', prog: 'What’s on', details: 'Details', source: 'Source', site: 'Official page', back: 'All festivals & events', prev: 'Previous', next: 'Next', more: 'More festivals', note: 'Dates come from the Jung-gu, Nam-gu, Dong-gu and Buk-gu tourism sites and local news, and can change. Check before you go. Photos are mood images.', none: 'Nothing here right now. Try another filter.', tip: 'Tip', yearT: 'Every year in Ulsan', yearL: 'Festivals that return each year, by month. Exact 2027 dates are added when the districts announce them.' },
-  ko: { kicker: '축제 · 행사', title: '지금 울산에서 열리는 축제', lead: '원도심에 내리는 눈, 십리대숲 빛 쇼, 간절곶의 2027년 첫 해돋이까지. 매년 돌아오는 울산 축제도 함께 모았어요.', homeT: '지금 울산에서', homeNote: '지금 열리고 있거나 곧 시작하는 축제·행사예요. 누르면 시간, 장소, 가는 길을 볼 수 있어요.', all: '축제·행사 전체 보기', st: { any: '전체', on: '진행 중', soon: '곧 시작', past: '종료' }, areaAll: '전체 지역', count: (n) => `축제·행사 ${n}개`, when: '기간', hours: '시간', where: '장소', prog: '프로그램', details: '자세히 보기', source: '출처', site: '공식 페이지', back: '축제·행사 전체', prev: '이전', next: '다음', more: '다른 축제', note: '일정은 중구·남구·동구·북구 관광 사이트와 지역 언론을 바탕으로 했고 바뀔 수 있어요. 가기 전에 확인하세요. 사진은 분위기 이미지예요.', none: '조건에 맞는 축제가 없어요. 다른 필터를 눌러 보세요.', tip: '팁', yearT: '매년 열리는 울산 축제', yearL: '해마다 돌아오는 축제를 달별로 모았어요. 2027년 정확한 날짜는 구·군이 발표하면 추가할게요.' },
-  ja: { kicker: '祭り・イベント', title: '今の蔚山のお祭り', lead: '旧市街に降る雪、十里竹林の光のショー、艮絶串の2027年初日の出。毎年開かれる蔚山の祭りもまとめました。', homeT: '今の蔚山', homeNote: '開催中・まもなく始まる祭りとイベントです。タップすると時間、場所、行き方が見られます。', all: '祭り・イベントをすべて見る', st: { any: 'すべて', on: '開催中', soon: 'まもなく', past: '終了' }, areaAll: '全エリア', count: (n) => `祭り・イベント ${n}件`, when: '期間', hours: '時間', where: '場所', prog: 'プログラム', details: '詳しく見る', source: '出典', site: '公式ページ', back: '祭り・イベント一覧', prev: '前へ', next: '次へ', more: 'ほかの祭り', note: '日程は中区・南区・東区・北区の観光サイトと地元報道に基づき、変更される場合があります。お出かけ前にご確認ください。写真はイメージです。', none: '該当する祭りがありません。別の条件をお試しください。', tip: 'ヒント', yearT: '毎年の蔚山の祭り', yearL: '毎年開かれる祭りを月別にまとめました。2027年の正確な日程は発表され次第追加します。' },
-  zh: { kicker: '节庆 · 活动', title: '蔚山正在举办的节庆', lead: '老城区的人工雪、十里竹林灯光秀、艮绝串2027年第一缕日出，还有每年举办的蔚山节庆。', homeT: '此刻的蔚山', homeNote: '正在举办或即将开始的节庆活动。点开可查看时间、地点和交通。', all: '查看全部节庆活动', st: { any: '全部', on: '进行中', soon: '即将开始', past: '已结束' }, areaAll: '全部区域', count: (n) => `${n}个节庆活动`, when: '日期', hours: '时间', where: '地点', prog: '活动内容', details: '查看详情', source: '来源', site: '官方页面', back: '全部节庆活动', prev: '上一个', next: '下一个', more: '更多节庆', note: '日期依据中区、南区、东区、北区旅游网站和当地新闻整理，可能变动，出发前请确认。图片为氛围图。', none: '暂无符合条件的活动，请换个筛选。', tip: '提示', yearT: '蔚山每年的节庆', yearL: '按月份整理每年举办的节庆，2027年具体日期公布后补充。' },
+  en: { kicker: 'Festivals & events', title: 'What’s on in Ulsan', lead: 'Snow in the old town, a light show in the bamboo forest and the first sunrise of 2027 at Ganjeolgot, plus the festivals that come back every year.', homeT: 'Right now in Ulsan', homeNote: 'Festivals and events on now or starting soon. Tap one for times, the place and how to get there.', all: 'All festivals & events', st: { any: 'All', on: 'On now', soon: 'Coming up', past: 'Finished' }, areaAll: 'All areas', count: (n) => `${n} festivals & events`, when: 'Dates', hours: 'Hours', where: 'Where', prog: 'What’s on', details: 'Details', source: 'Source', site: 'Official page', back: 'All festivals & events', prev: 'Previous', next: 'Next', more: 'More festivals', note: 'Dates come from the Jung-gu, Nam-gu, Dong-gu, Buk-gu and Ulju-gun tourism sites and local news, and can change. Check before you go. Photos are mood images.', none: 'Nothing here right now. Try another filter.', tip: 'Tip', yearT: 'Every year in Ulsan', yearL: 'Festivals that return each year, by month. Exact 2027 dates are added when the districts announce them.' },
+  ko: { kicker: '축제 · 행사', title: '지금 울산에서 열리는 축제', lead: '원도심에 내리는 눈, 십리대숲 빛 쇼, 간절곶의 2027년 첫 해돋이까지. 매년 돌아오는 울산 축제도 함께 모았어요.', homeT: '지금 울산에서', homeNote: '지금 열리고 있거나 곧 시작하는 축제·행사예요. 누르면 시간, 장소, 가는 길을 볼 수 있어요.', all: '축제·행사 전체 보기', st: { any: '전체', on: '진행 중', soon: '곧 시작', past: '종료' }, areaAll: '전체 지역', count: (n) => `축제·행사 ${n}개`, when: '기간', hours: '시간', where: '장소', prog: '프로그램', details: '자세히 보기', source: '출처', site: '공식 페이지', back: '축제·행사 전체', prev: '이전', next: '다음', more: '다른 축제', note: '일정은 중구·남구·동구·북구·울주군 관광 사이트와 지역 언론을 바탕으로 했고 바뀔 수 있어요. 가기 전에 확인하세요. 사진은 분위기 이미지예요.', none: '조건에 맞는 축제가 없어요. 다른 필터를 눌러 보세요.', tip: '팁', yearT: '매년 열리는 울산 축제', yearL: '해마다 돌아오는 축제를 달별로 모았어요. 2027년 정확한 날짜는 구·군이 발표하면 추가할게요.' },
+  ja: { kicker: '祭り・イベント', title: '今の蔚山のお祭り', lead: '旧市街に降る雪、十里竹林の光のショー、艮絶串の2027年初日の出。毎年開かれる蔚山の祭りもまとめました。', homeT: '今の蔚山', homeNote: '開催中・まもなく始まる祭りとイベントです。タップすると時間、場所、行き方が見られます。', all: '祭り・イベントをすべて見る', st: { any: 'すべて', on: '開催中', soon: 'まもなく', past: '終了' }, areaAll: '全エリア', count: (n) => `祭り・イベント ${n}件`, when: '期間', hours: '時間', where: '場所', prog: 'プログラム', details: '詳しく見る', source: '出典', site: '公式ページ', back: '祭り・イベント一覧', prev: '前へ', next: '次へ', more: 'ほかの祭り', note: '日程は中区・南区・東区・北区・蔚州郡の観光サイトと地元報道に基づき、変更される場合があります。お出かけ前にご確認ください。写真はイメージです。', none: '該当する祭りがありません。別の条件をお試しください。', tip: 'ヒント', yearT: '毎年の蔚山の祭り', yearL: '毎年開かれる祭りを月別にまとめました。2027年の正確な日程は発表され次第追加します。' },
+  zh: { kicker: '节庆 · 活动', title: '蔚山正在举办的节庆', lead: '老城区的人工雪、十里竹林灯光秀、艮绝串2027年第一缕日出，还有每年举办的蔚山节庆。', homeT: '此刻的蔚山', homeNote: '正在举办或即将开始的节庆活动。点开可查看时间、地点和交通。', all: '查看全部节庆活动', st: { any: '全部', on: '进行中', soon: '即将开始', past: '已结束' }, areaAll: '全部区域', count: (n) => `${n}个节庆活动`, when: '日期', hours: '时间', where: '地点', prog: '活动内容', details: '查看详情', source: '来源', site: '官方页面', back: '全部节庆活动', prev: '上一个', next: '下一个', more: '更多节庆', note: '日期依据中区、南区、东区、北区、蔚州郡旅游网站和当地新闻整理，可能变动，出发前请确认。图片为氛围图。', none: '暂无符合条件的活动，请换个筛选。', tip: '提示', yearT: '蔚山每年的节庆', yearL: '按月份整理每年举办的节庆，2027年具体日期公布后补充。' },
 };

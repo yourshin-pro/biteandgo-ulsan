@@ -21,7 +21,7 @@ const copy = {
   en: {
     kicker: 'BITE · Eat like a local',
     title: 'Where Ulsan actually eats',
-    lead: 'Eonyang bulgogi off the grill, raw fish at Bangeojin, snow crab in Jeongja and street food at the night market. 30 Ulsan favourites chosen for travellers, with the Korean you need to order.',
+    lead: 'Eonyang bulgogi off the grill, raw fish at Bangeojin, snow crab in Jeongja and street food at the night market. 44 Ulsan favourites chosen for travellers, with the Korean you need to order.',
     trust: ['Long-time locals’ favourites', 'Order cards in Korean', 'Solo-friendly spots marked'],
     all: 'All',
     area: 'Area',
@@ -55,7 +55,7 @@ const copy = {
   ko: {
     kicker: 'BITE · 현지인처럼 먹기',
     title: '울산 사람들이 진짜 가는 맛집',
-    lead: '석쇠에 구운 언양불고기, 방어진 회, 정자 대게, 야시장 길거리 음식까지. 외국인 여행자를 위해 고른 울산 맛집 30곳과 주문할 때 필요한 한국어를 담았어요.',
+    lead: '석쇠에 구운 언양불고기, 방어진 회, 정자 대게, 야시장 길거리 음식까지. 외국인 여행자를 위해 고른 울산 맛집 44곳과 주문할 때 필요한 한국어를 담았어요.',
     trust: ['울산 사람들 단골집', '한국어 주문 카드', '혼밥 가능한 곳 표시'],
     all: '전체',
     area: '지역',

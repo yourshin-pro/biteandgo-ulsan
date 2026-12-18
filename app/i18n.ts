@@ -20,9 +20,9 @@ const en = {
   },
   ticker: ['Eonyang bulgogi', 'Daewangam', 'Sipri bamboo forest', 'Whale cruise', 'Jeongja snow crab', 'Ganjeolgot sunrise', 'Yeongnam Alps', 'Night market'],
   tiles: {
-    bite: { t: 'BITE', d: 'Local food', n: '30 local spots' },
+    bite: { t: 'BITE', d: 'Local food', n: '44 local spots' },
     go: { t: 'GO', d: 'Tours & tickets', n: '11 tours' },
-    stay: { t: 'STAY', d: 'Stays', n: '20 stays' },
+    stay: { t: 'STAY', d: 'Stays', n: '25 stays' },
   },
   now: { t: 'Right now in Ulsan', more: 'See all' },
   ai: {
@@ -60,9 +60,9 @@ const ko: Dict = {
   },
   ticker: ['언양불고기', '대왕암', '십리대숲', '고래바다여행선', '정자항 대게', '간절곶 해돋이', '영남알프스', '큰애기 야시장'],
   tiles: {
-    bite: { t: 'BITE', d: '현지 맛집', n: '맛집 30곳' },
+    bite: { t: 'BITE', d: '현지 맛집', n: '맛집 44곳' },
     go: { t: 'GO', d: '투어·입장권', n: '투어 11개' },
-    stay: { t: 'STAY', d: '숙소', n: '숙소 20곳' },
+    stay: { t: 'STAY', d: '숙소', n: '숙소 25곳' },
   },
   now: { t: '지금 울산에서', more: '전체 보기' },
   ai: {
@@ -98,9 +98,9 @@ const ja: Dict = {
   },
   ticker: ['彦陽プルコギ', '大王岩', '十里竹林', 'クジラ観察船', '亭子港のカニ', '艮絶串の日の出', '嶺南アルプス', '夜市'],
   tiles: {
-    bite: { t: 'BITE', d: '地元グルメ', n: '30軒' },
+    bite: { t: 'BITE', d: '地元グルメ', n: '44軒' },
     go: { t: 'GO', d: 'ツアー・入場券', n: '11件' },
-    stay: { t: 'STAY', d: '宿泊', n: '20軒' },
+    stay: { t: 'STAY', d: '宿泊', n: '25軒' },
   },
   now: { t: 'いまの蔚山', more: 'すべて見る' },
   ai: {
@@ -136,9 +136,9 @@ const zh: Dict = {
   },
   ticker: ['彦阳烤肉', '大王岩', '十里竹林', '观鲸游船', '亭子港雪蟹', '艮绝串日出', '岭南阿尔卑斯', '夜市'],
   tiles: {
-    bite: { t: 'BITE', d: '本地美食', n: '30家' },
+    bite: { t: 'BITE', d: '本地美食', n: '44家' },
     go: { t: 'GO', d: '行程·门票', n: '11项' },
-    stay: { t: 'STAY', d: '住宿', n: '20家' },
+    stay: { t: 'STAY', d: '住宿', n: '25家' },
   },
   now: { t: '现在的蔚山', more: '查看全部' },
   ai: {

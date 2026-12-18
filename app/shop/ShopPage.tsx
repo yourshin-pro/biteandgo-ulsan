@@ -10,6 +10,8 @@ import { useLang } from '../useLang';
 import { sc } from './copy';
 import { loadOrders, type MyOrder } from './mine';
 import { productById, products, type Kind } from './products';
+import { farms, markets, specialties, ULJU_FARM_SRC, ULJU_MARKET_SRC, ULJU_SHOP_SRC, uljuCopy } from './ulju';
+import { naverSearch } from '../naver';
 import '../bite/bite.css';
 import '../tours.css';
 import './checkout.css';
@@ -40,6 +42,7 @@ export default function ShopPage() {
         </section>
         <nav className="band sh-jump" aria-label={c.title}>
           {kinds.map(({ k, icon }) => <a key={k} href={`#${k}`}>{icon} {c.tabs[k].t}</a>)}
+          <a href="#ulju">🍐 {uljuCopy[lang].jump}</a>
         </nav>
         {kinds.map(({ k, icon }) => (
           <section key={k} className="band sh-sec" id={k}>
@@ -69,6 +72,55 @@ export default function ShopPage() {
             </div>
           </section>
         ))}
+        <section className="band sh-sec" id="ulju">
+          <h2>🍐 {uljuCopy[lang].t}</h2>
+          <p className="note" style={{ marginTop: -8 }}>{uljuCopy[lang].lead}</p>
+          <h3 className="sh-sub">{uljuCopy[lang].specT}</h3>
+          <div className="cards">
+            {specialties.map((x) => (
+              <div key={x.ko} className="card2">
+                <span className="ic" aria-hidden="true">{x.icon}</span>
+                <h3>{tx(x.name, lang)}</h3>
+                {lang !== 'ko' && <small className="sh-ko" lang="ko">{x.ko}</small>}
+                <p>{tx(x.d, lang)}</p>
+                {x.when && <p><b>{uljuCopy[lang].when}</b> · {tx(x.when, lang)}</p>}
+              </div>
+            ))}
+          </div>
+          <h3 className="sh-sub">{uljuCopy[lang].mktT}</h3>
+          <p className="note">{uljuCopy[lang].mktL}</p>
+          <div className="cards">
+            {markets.map((x) => (
+              <div key={x.ko} className="card2">
+                <span className="ic" aria-hidden="true">🧺</span>
+                <h3>{tx(x.name, lang)}</h3>
+                {x.days && <p><b>{tx(x.days, lang)}</b></p>}
+                <p>{tx(x.note, lang)}</p>
+                <small className="sh-ko" lang="ko">{x.addr}</small>
+                <a href={naverSearch(`${x.ko.split(" · ")[0]} (울주군)`)} target="_blank" rel="noopener noreferrer">{uljuCopy[lang].map} ↗</a>
+              </div>
+            ))}
+          </div>
+          <h3 className="sh-sub">{uljuCopy[lang].farmT}</h3>
+          <p className="note">{uljuCopy[lang].farmL}</p>
+          <div className="cards">
+            {farms.map((x) => (
+              <div key={x.ko} className="card2">
+                <span className="ic" aria-hidden="true">🌾</span>
+                <h3>{tx(x.name, lang)}</h3>
+                <small className="sh-ko" lang="ko">{x.ko} · {tx(x.area, lang)}</small>
+                <p>{tx(x.what, lang)}</p>
+                <a href={naverSearch(`${x.ko.replace("㈜", "")} (울주군)`)} target="_blank" rel="noopener noreferrer">{uljuCopy[lang].map} ↗</a>
+              </div>
+            ))}
+          </div>
+          <p className="note" style={{ marginTop: 16 }}>
+            {uljuCopy[lang].src}{' '}
+            <a href={ULJU_SHOP_SRC} target="_blank" rel="noopener noreferrer">↗ 1</a>{' '}
+            <a href={ULJU_MARKET_SRC} target="_blank" rel="noopener noreferrer">↗ 2</a>{' '}
+            <a href={ULJU_FARM_SRC} target="_blank" rel="noopener noreferrer">↗ 3</a>
+          </p>
+        </section>
         {mine.length > 0 && (
           <section className="band" id="mine">
             <h2>{c.mineT}</h2>

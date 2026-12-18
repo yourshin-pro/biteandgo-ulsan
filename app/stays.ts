@@ -39,10 +39,13 @@ const F = {
   hike: t('Alps hiking base', '영남알프스 산행 거점', '嶺南アルプス登山拠点', '岭南阿尔卑斯登山据点'),
   hanok: t('Hanok style', '한옥 감성', '韓屋スタイル', '韩屋风格'),
   family: t('Fits families', '가족 여행', 'ファミリー向け', '适合家庭'),
+  rooftop: t('Rooftop', '루프탑', 'ルーフトップ', '屋顶露台'),
+  bbq: t('BBQ area', '바비큐장', 'BBQ場', '烧烤区'),
 };
 
 const SAMSAN = t('Samsan-dong, Nam-gu', '남구 삼산동', '南区・三山洞', '南区·三山洞');
 const CARMORE = 'Carmore (OTA rates)';
+const ULJU = 'Ulju-gun tourism site (registered lodging)';
 
 export const stays: Stay[] = [
   { id: 'lotte-hotel-ulsan', kind: 'hotel', img: 'photo-1631049035182-249067d7618e',
@@ -145,6 +148,32 @@ export const stays: Stay[] = [
     near: t('About 8 min by car from the park; public parking nearby', '공원에서 차로 약 8분, 근처 공영주차장', '公園から車で約8分、近くに公営駐車場', '距公园车程约8分钟，附近有公共停车场'),
     summary: t('A stylish small guesthouse with a friendly host, rated 9.4 from 61 Yeogi reviews. Good value for solo travellers.', '친절한 호스트의 감성 게스트하우스, 여기어때 후기 61개 평점 9.4. 1인 여행자에게 가성비가 좋아요.', '親切なホストのおしゃれなゲストハウス。Yeogiレビュー61件で評価9.4、一人旅にお得。', '主人热情的小清新民宿，Yeogi 61条评价9.4分，独自旅行超值。'),
     features: [F.parking], price: { amt: 0, cur: 'KRW' }, score: 9.4, rating: '9.4 / 10 (61)', source: 'Yeogi' },
+  // ── Ulju-gun registered lodgings, from the county tourism site (관광숙박 · 한옥체험 · 숙박업 lists), Dec 2026. Rates not checked. ──
+  { id: 'the-bamboo-hotel', kind: 'resort', img: 'photo-1784686439459-68bba6282d95',
+    name: t('The Bamboo Hotel', '더뱀부호텔', 'ザ・バンブーホテル', '竹子酒店'), area: t('Alps hot springs, Ulju-gun', '울주군 알프스온천', '蔚州郡・アルプス温泉', '蔚州郡·阿尔卑斯温泉'),
+    near: t('3 min walk from the Ganwolsa bus stop; close to the Alps Welcome Center and the Sinbulsan trails', '간월사앞 정류장 도보 3분, 영남알프스 복합웰컴센터·신불산 등산로 근처', '肝月寺前バス停から徒歩3分、アルプスウェルカムセンター・神仏山登山道の近く', '距肝月寺前公交站步行3分钟，靠近岭南阿尔卑斯游客中心和神佛山登山道'),
+    summary: t('A 20-room tourist hotel with a swimming pool, registered with Ulju-gun. A base for Ganwoljae, the silver-grass plateau and Paraeso Falls.', '울주군 등록 관광숙박 시설. 객실 20실, 수영장. 간월재·신불산 억새평원·파래소폭포 거점으로 좋아요.', '蔚州郡登録の観光宿泊施設。20室、プール付き。肝月峠・神仏山のススキ平原・パレソ滝の拠点に。', '蔚州郡登记的观光住宿，20间客房，有泳池。适合作为肝月岭、神佛山芒草原和帕莱索瀑布的据点。'),
+    features: [F.pool, F.hike], price: { amt: 0, cur: 'KRW' }, rating: '-', source: ULJU },
+  { id: 'on-the-wave-hotel', kind: 'hotel', img: 'photo-1631049035182-249067d7618e',
+    name: t('On The Wave Hotel', '온더웨이브호텔', 'オン・ザ・ウェーブホテル', '浪上酒店'), area: t('Ganjeolgot, Ulju coast', '울주 해안 간절곶', '蔚州の海岸・艮絶串', '蔚州海岸·艮绝串'),
+    near: t('On the Ganjeolgot coastal road, 7 min walk from the Pyeongdong bus stop', '간절곶해안길, 평동마을입구 정류장 도보 7분', '艮絶串海岸道路沿い、平洞村入口バス停から徒歩7分', '艮绝串海岸路上，距平洞村入口公交站步行7分钟'),
+    summary: t('A 30-room hotel by the sunrise cape with a rooftop, café-bar, BBQ area and restaurant. Wake up and walk to the first sun of the day.', '해맞이 곶 옆 30실 호텔. 루프탑, 카페&바, 바비큐장, 식당. 일어나서 바로 일출을 보러 걸어가요.', '日の出の岬そばの30室のホテル。ルーフトップ、カフェ&バー、BBQ場、レストラン。起きてすぐ日の出へ。', '日出海角旁30间客房的酒店，有屋顶、咖啡酒吧、烧烤区和餐厅，起床就能走去看日出。'),
+    features: [F.rooftop, F.bbq, F.breakfast], price: { amt: 0, cur: 'KRW' }, rating: '-', source: ULJU },
+  { id: 'bienvenue-jinha', kind: 'home', img: 'photo-1711059985570-4c32ed12a12c',
+    name: t('Bienvenue', '비엔베뉴', 'ビエンベニュ', '欢迎之家'), area: t('Jinha Beach, Ulju coast', '울주 해안 진하해수욕장', '蔚州の海岸・鎮下海水浴場', '蔚州海岸·镇下海水浴场'),
+    near: t('Jinha beach road; Ganjeolgot, Myeongseondo and Seosaengpo Castle nearby', '진하해변길, 간절곶·명선도·서생포왜성 근처', '鎮下海辺の道、艮絶串・明仙島・西生浦倭城の近く', '镇下海滨路，靠近艮绝串、明仙岛和西生浦倭城'),
+    summary: t('A small 7-room stay by Jinha Beach with a shared multi-room and barbecue. Good for friends or a family after the night lights on Myeongseondo.', '진하해수욕장 앞 7실 소규모 숙소. 멀티룸과 바비큐. 명선도 야경 보고 친구·가족끼리 묵기 좋아요.', '鎮下海水浴場前の7室の小さな宿。マルチルームとBBQ。明仙島の夜景の後、友人や家族で。', '镇下海水浴场前7间客房的小型住宿，有多功能室和烧烤，看完明仙岛夜景后适合朋友家人入住。'),
+    features: [F.beach, F.bbq, F.family], price: { amt: 0, cur: 'KRW' }, rating: '-', source: ULJU },
+  { id: 'browndot-jinha', kind: 'hotel', img: 'photo-1639678349557-ffe5bed73ce7',
+    name: t('Brown Dot Hotel Jinha Beach', '브라운도트 진하해수욕장점', 'ブラウンドット 鎮下海水浴場店', '布朗点酒店 镇下海水浴场店'), area: t('Jinha Beach, Ulju coast', '울주 해안 진하해수욕장', '蔚州の海岸・鎮下海水浴場', '蔚州海岸·镇下海水浴场'),
+    near: t('In the Jinha beach village, a short walk to the sand', '진하 해변 마을, 해변까지 금방', '鎮下の海辺の町、砂浜まですぐ', '镇下海滨村，走几步就到沙滩'),
+    summary: t('A 39-room branch of a Korean budget-hotel chain on the county’s lodging list. A simple, clean option for the Ganjeolgot sunrise.', '울주군 숙박업소 목록에 있는 국내 중저가 체인 39실. 간절곶 해맞이 일정에 무난한 선택.', '郡の宿泊施設リストにある韓国の格安チェーン（39室）。艮絶串の日の出旅に手頃な選択。', '列入郡住宿名单的韩国平价连锁（39间），去艮绝串看日出的简单干净之选。'),
+    features: [F.beach], price: { amt: 0, cur: 'KRW' }, rating: '-', source: ULJU },
+  { id: 'dadam-hanok', kind: 'home', img: 'photo-1549638441-b787d2e11f14',
+    name: t('Dadam Hanok', '다담한옥', 'タダム韓屋', '茶谈韩屋'), area: t('Sangbuk-myeon, Ulju-gun', '울주군 상북면', '蔚州郡・上北面', '蔚州郡·上北面'),
+    near: t('At the foot of the Yeongnam Alps, surrounded by hills', '영남알프스 자락, 사방이 산', '嶺南アルプスのふもと、四方を山に囲まれて', '岭南阿尔卑斯山脚，四面环山'),
+    summary: t('A hanok stay built around tea: each room has its own tea corner. The county’s listed hanok experience. Book on its own website.', '차(茶)와 이야기가 있는 한옥. 방마다 다른 차실이 있어요. 울주군 한옥체험 숙소, 예약은 자체 홈페이지에서.', 'お茶と語らいの韓屋。部屋ごとに異なる茶室があります。郡の韓屋体験宿、予約は公式サイトで。', '以茶为主题的韩屋，每间房都有不同的茶室。郡登记的韩屋体验住宿，需在官网预订。'),
+    features: [F.hanok, F.hike], price: { amt: 0, cur: 'KRW' }, rating: '-', source: ULJU },
 ];
 
 // Shown when a stay's price could not be read from the booking sites (price.amt 0).

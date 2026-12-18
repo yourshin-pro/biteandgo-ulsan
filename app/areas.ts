@@ -29,6 +29,10 @@ export const areas: Area[] = [
     name: { en: 'Eonyang & Yeongnam Alps', ko: '언양·영남알프스', ja: '彦陽・嶺南アルプス', zh: '彦阳·岭南阿尔卑斯' },
     style: { en: 'Hiking, hot springs, KTX', ko: '산행·온천·KTX', ja: '登山・温泉・KTX', zh: '徒步·温泉·KTX' },
     good: { en: 'Hot-spring hotels at the foot of the Alps, bulgogi town and the KTX station nearby.', ko: '영남알프스 자락의 온천 호텔, 불고기 마을, 가까운 KTX역.', ja: 'アルプスのふもとの温泉ホテル、プルコギの町、近くのKTX駅。', zh: '阿尔卑斯山脚的温泉酒店、烤肉小镇和附近的KTX站。' } },
+  { id: 'jinha', icon: '🌅', img: 'photo-1715549950648-2fdf9f134b2d', match: 'Ulju coast',
+    name: { en: 'Jinha Beach & Ganjeolgot', ko: '진하해수욕장·간절곶', ja: '鎮下海水浴場・艮絶串', zh: '镇下海水浴场·艮绝串' },
+    style: { en: 'Sunrise coast, surfing', ko: '해돋이 해안·서핑', ja: '日の出の海岸・サーフィン', zh: '日出海岸·冲浪' },
+    good: { en: 'Small hotels by the sand, first sunrise at Ganjeolgot and raw fish at Gangyang.', ko: '해변 앞 작은 호텔, 간절곶 해돋이, 강양 회단지.', ja: '砂浜前の小さなホテル、艮絶串の日の出、江陽の刺身。', zh: '海边小酒店、艮绝串日出和江阳生鱼片。' } },
 ];
 
 export const stayTypes: { id: string; now: boolean; name: T4; d: T4 }[] = [

@@ -20,7 +20,7 @@ const copy = {
   en: {
     kicker: 'STAY · Ulsan stays',
     title: 'Where to sleep in Ulsan',
-    lead: '20 hand-picked stays: city hotels in Samsan, sea-view rooms by Ilsan Beach and Daewangam, hot-spring resorts under the Yeongnam Alps and cosy guesthouses and Airbnbs.',
+    lead: '25 hand-picked stays: city hotels in Samsan, sea-view rooms by Ilsan Beach and Daewangam, hot-spring resorts under the Yeongnam Alps, small hotels by Jinha Beach and Ganjeolgot, a hanok and cosy guesthouses and Airbnbs.',
     all: 'All',
     from: 'from',
     night: 'per night',
@@ -28,7 +28,7 @@ const copy = {
     area: 'Area',
     near: 'Getting there',
     rating: 'Guest rating',
-    note: 'Candidate properties, not partners yet. Prices are the lowest rates shown on Agoda, Trip.com, Yeogi and Airbnb in Dec 2026 and change by date.',
+    note: 'Candidate properties, not partners yet. Prices are the lowest rates shown on Agoda, Trip.com, Yeogi and Airbnb in Dec 2026 and change by date. Ulju-gun stays marked as registered lodging come from the county tourism site; check rates by date.',
     trust: ['Near the river, the sea or KTX', 'Well-reviewed rooms', 'Help in English'],
     form: {
       title: 'Ask about this stay',
@@ -49,7 +49,7 @@ const copy = {
   ko: {
     kicker: 'STAY · 울산 숙소',
     title: '울산, 어디서 잘까?',
-    lead: '삼산 시내 호텔, 일산해수욕장·대왕암 오션뷰, 영남알프스 온천 리조트, 아늑한 게스트하우스와 에어비앤비까지 20곳을 골랐어요.',
+    lead: '삼산 시내 호텔, 일산해수욕장·대왕암 오션뷰, 영남알프스 온천 리조트, 아늑한 게스트하우스와 진하·간절곶 해변 호텔, 한옥, 에어비앤비까지 25곳을 골랐어요.',
     all: '전체',
     from: '최저',
     night: '1박',
@@ -57,7 +57,7 @@ const copy = {
     area: '지역',
     near: '위치',
     rating: '평점',
-    note: '제휴 전 후보 숙소입니다. 가격은 2026년 12월 아고다·트립닷컴·여기어때·에어비앤비 최저 표시가이며 날짜별로 달라져요.',
+    note: '제휴 전 후보 숙소입니다. 가격은 2026년 12월 아고다·트립닷컴·여기어때·에어비앤비 최저 표시가이며 날짜별로 달라져요. 울주군 등록 숙소는 울주군 관광 누리집 목록에서 가져왔고 요금은 날짜별로 확인하세요.',
     trust: ['강·바다·KTX 가까운 위치', '평점 좋은 객실', '영어 안내 지원'],
     form: {
       title: '숙소 예약 문의',
@@ -75,8 +75,8 @@ const copy = {
       doneBody: '실제 사이트에서는 숙소와 저희 팀에 전달돼요. 미리보기에서는 아무것도 전송되지 않아요.',
     },
   },
-  ja: { ...stayCopy.ja, kicker: 'STAY · 蔚山の宿', title: '蔚山、どこに泊まる?', lead: '三山のシティホテル、日山海水浴場・大王岩のオーシャンビュー、嶺南アルプスの温泉リゾート、居心地のいいゲストハウスとAirbnbまで20軒を厳選。', trust: ['川・海・KTXの近く', '評価の高い客室', '英語でサポート'], note: '提携前の候補施設です。料金は2026年12月にAgoda・Trip.com・Yeogi・Airbnbで表示された最安値で、日付により変わります。' },
-  zh: { ...stayCopy.zh, kicker: 'STAY · 蔚山住宿', title: '在蔚山住哪里?', lead: '精选20家：三山市区酒店、日山海滩和大王岩海景房、岭南阿尔卑斯温泉度假村，以及温馨的民宿和爱彼迎。', trust: ['靠近河边、海边或KTX', '好评客房', '英语协助'], note: '以下为合作前的候选住宿。价格为2026年12月Agoda、Trip.com、Yeogi和Airbnb显示的最低价，会随日期变化。' },
+  ja: { ...stayCopy.ja, kicker: 'STAY · 蔚山の宿', title: '蔚山、どこに泊まる?', lead: '三山のシティホテル、日山海水浴場・大王岩のオーシャンビュー、嶺南アルプスの温泉リゾート、居心地のいいゲストハウスと鎮下・艮絶串の海辺のホテル、韓屋、Airbnbまで25軒を厳選。', trust: ['川・海・KTXの近く', '評価の高い客室', '英語でサポート'], note: '提携前の候補施設です。料金は2026年12月にAgoda・Trip.com・Yeogi・Airbnbで表示された最安値で、日付により変わります。蔚州郡の登録宿は郡の観光サイトの一覧から掲載しており、料金は日付ごとにご確認ください。' },
+  zh: { ...stayCopy.zh, kicker: 'STAY · 蔚山住宿', title: '在蔚山住哪里?', lead: '精选25家：三山市区酒店、日山海滩和大王岩海景房、岭南阿尔卑斯温泉度假村，镇下·艮绝串海边酒店、韩屋，以及温馨的民宿和爱彼迎。', trust: ['靠近河边、海边或KTX', '好评客房', '英语协助'], note: '以下为合作前的候选住宿。价格为2026年12月Agoda、Trip.com、Yeogi和Airbnb显示的最低价，会随日期变化。蔚州郡登记住宿来自郡旅游官网名单，价格请按日期确认。' },
 };
 
 export default function StayPage() {
