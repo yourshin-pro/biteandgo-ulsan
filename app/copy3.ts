@@ -6,7 +6,7 @@ type Row = { k: string; v: string };
 
 export const ride: L<{ kicker: string; title: string; lead: string; taxiT: string; taxiL: string; show: string; phrasesT: string; phrasesL: string; howT: string; how: Row[]; svcT: string; svcL: string; svc: { icon: string; t: string; d: string }[]; soon: string }> = {
   en: {
-    kicker: 'RIDE · Getting around', title: 'Get around Ulsan without the stress', lead: 'Taxi cards in big Korean that you can show or play out loud, plus KTX, the Donghae Line, buses and airport links.',
+    kicker: 'RIDE · Getting around', title: 'Taxis, trains and buses in Ulsan', lead: 'Taxi cards in big Korean that you can show or play out loud, plus KTX, the Donghae Line, buses and airport links.',
     taxiT: 'Taxi cards', taxiL: 'Show the card to the driver, or press Listen and let your phone say it.', show: 'Show driver',
     phrasesT: 'Korean for taxis, buses & trains', phrasesL: 'Press Listen to hear each phrase.',
     howT: 'How to get around',
@@ -27,7 +27,7 @@ export const ride: L<{ kicker: string; title: string; lead: string; taxiT: strin
     soon: 'Coming soon',
   },
   ko: {
-    kicker: 'RIDE · 이동', title: '울산 이동, 스트레스 없이', lead: '기사님께 보여주거나 소리로 들려줄 수 있는 큰 글씨 택시 카드, 그리고 KTX·동해선·버스·공항 이동 방법을 정리했어요.',
+    kicker: 'RIDE · 이동', title: '울산 택시·기차·버스 이용법', lead: '기사님께 보여주거나 소리로 들려줄 수 있는 큰 글씨 택시 카드, 그리고 KTX·동해선·버스·공항 이동 방법을 정리했어요.',
     taxiT: '택시 카드', taxiL: '카드를 기사님께 보여주거나, 듣기를 눌러 휴대폰이 대신 말하게 하세요.', show: '기사님께 보여주기',
     phrasesT: '택시·버스·기차에서 쓰는 한국어', phrasesL: '듣기를 누르면 음성이 나와요.',
     howT: '이렇게 이동해요',
@@ -48,7 +48,7 @@ export const ride: L<{ kicker: string; title: string; lead: string; taxiT: strin
     soon: '준비 중',
   },
   ja: {
-    kicker: 'RIDE · 移動', title: '蔚山の移動をストレスなく', lead: '運転手に見せたり音声で伝えたりできる大きな文字のタクシーカードと、KTX・東海線・バス・空港アクセスの使い方をまとめました。',
+    kicker: 'RIDE · 移動', title: '蔚山のタクシー・鉄道・バス', lead: '運転手に見せたり音声で伝えたりできる大きな文字のタクシーカードと、KTX・東海線・バス・空港アクセスの使い方をまとめました。',
     taxiT: 'タクシーカード', taxiL: 'カードを運転手に見せるか、「聞く」を押してスマホに話してもらいましょう。', show: '運転手に見せる',
     phrasesT: 'タクシー・バス・鉄道で使える韓国語', phrasesL: '「聞く」で音声が流れます。',
     howT: '移動のしかた',
@@ -69,7 +69,7 @@ export const ride: L<{ kicker: string; title: string; lead: string; taxiT: strin
     soon: '準備中',
   },
   zh: {
-    kicker: 'RIDE · 出行', title: '在蔚山轻松出行', lead: '可以给司机看、也能直接播放语音的大字出租车卡片，以及KTX、东海线、公交和机场交通的使用方法。',
+    kicker: 'RIDE · 出行', title: '蔚山出租车、火车和公交', lead: '可以给司机看、也能直接播放语音的大字出租车卡片，以及KTX、东海线、公交和机场交通的使用方法。',
     taxiT: '出租车卡片', taxiL: '把卡片给司机看，或点“听”让手机替你说。', show: '给司机看',
     phrasesT: '出租车、公交和火车韩语', phrasesL: '点“听”播放语音。',
     howT: '怎么出行',
@@ -94,7 +94,7 @@ export const ride: L<{ kicker: string; title: string; lead: string; taxiT: strin
 type Item = { icon: string; t: string; d: string; link?: string; href?: string };
 export const local: L<{ kicker: string; title: string; lead: string; urgentT: string; urgent: Item[]; listT: string; list: Item[]; note: string }> = {
   en: {
-    kicker: 'LOCAL LIFE · Travel essentials', title: 'The everyday stuff, sorted', lead: 'Phone numbers, luggage, money, SIM cards and where to find a pharmacy. We link to the official services instead of rebuilding them.',
+    kicker: 'LOCAL LIFE · Travel essentials', title: 'Emergency numbers, money, SIMs and more', lead: 'Phone numbers, luggage, money, SIM cards and where to find a pharmacy. Each card links to the official service.',
     urgentT: 'Save these numbers',
     urgent: [
       { icon: '☎️', t: '1330 Travel Hotline', d: '24 hours, in English, Japanese, Chinese and more. Also helps with interpreting.', link: 'Call 1330', href: 'tel:1330' },
@@ -110,16 +110,16 @@ export const local: L<{ kicker: string; title: string; lead: string; urgentT: st
       { icon: 'ℹ️', t: 'Ulsan tourism', d: 'Ulsan City’s official tourism site with festivals, maps and the city tour bus.', link: 'Ulsan tourism', href: 'https://tour.ulsan.go.kr' },
       { icon: '💊', t: 'Pharmacy', d: 'Look for the 약 sign. Many close at night; convenience stores sell basic medicine.' },
       { icon: '🏥', t: 'Hospital', d: 'For emergencies call 119. 1330 can help you find a clinic with English-speaking staff.' },
-      { icon: '🚻', t: 'Toilets', d: 'Free and clean in metro stations, department stores and most beaches.' },
+      { icon: '🚻', t: 'Toilets', d: 'Free in train stations, bus terminals, department stores and at most beaches.' },
       { icon: '🏪', t: 'Convenience stores', d: 'Open 24 hours: snacks, T-money top-up, ATMs and basic medicine.' },
       { icon: '🧺', t: 'Laundry', d: 'Self-service coin laundries (빨래방) open late in most neighbourhoods.' },
-      { icon: '📡', t: 'Free Wi-Fi', d: 'Public Wi-Fi on metro trains, buses and in many public places.' },
+      { icon: '📡', t: 'Free Wi-Fi', d: 'Public Wi-Fi on city buses and in many parks and public buildings.' },
       { icon: '🛍', t: 'Tax refund', d: 'Look for Tax Free shops and bring your passport when you shop.' },
     ],
     note: 'General guidance, checked December 2026. Services and hours change, so confirm on the official site.',
   },
   ko: {
-    kicker: 'LOCAL LIFE · 여행 필수정보', title: '여행 중 필요한 생활 정보', lead: '긴급 전화, 짐 보관, 환전, 유심, 약국 찾기까지. 이미 잘 운영되는 공식 서비스는 새로 만들지 않고 바로 연결해 드려요.',
+    kicker: 'LOCAL LIFE · 여행 필수정보', title: '여행 중 필요한 생활 정보', lead: '긴급 전화, 짐 보관, 환전, 유심, 약국 찾기까지. 카드마다 공식 서비스로 바로 연결돼요.',
     urgentT: '꼭 저장해 두세요',
     urgent: [
       { icon: '☎️', t: '1330 관광통역안내전화', d: '24시간, 영어·일본어·중국어 등 지원. 통역도 도와줘요.', link: '1330 전화', href: 'tel:1330' },
@@ -135,16 +135,16 @@ export const local: L<{ kicker: string; title: string; lead: string; urgentT: st
       { icon: 'ℹ️', t: '울산 관광', d: '울산시 공식 관광 누리집. 축제, 지도, 시티투어 정보가 있어요.', link: '울산 관광', href: 'https://tour.ulsan.go.kr' },
       { icon: '💊', t: '약국', d: '“약” 간판을 찾으세요. 밤에는 닫는 곳이 많고 편의점에서 상비약을 팔아요.' },
       { icon: '🏥', t: '병원', d: '응급 시 119. 1330에서 영어 가능한 병원을 찾는 걸 도와줘요.' },
-      { icon: '🚻', t: '화장실', d: '지하철역, 백화점, 대부분의 해수욕장에 무료 화장실이 있어요.' },
+      { icon: '🚻', t: '화장실', d: '기차역, 버스터미널, 백화점, 대부분의 해수욕장에 무료 화장실이 있어요.' },
       { icon: '🏪', t: '편의점', d: '24시간. 간식, 티머니 충전, ATM, 상비약.' },
       { icon: '🧺', t: '세탁', d: '동네마다 늦게까지 여는 셀프 빨래방이 있어요.' },
-      { icon: '📡', t: '무료 와이파이', d: '지하철, 버스, 공공장소에서 공공 와이파이를 쓸 수 있어요.' },
+      { icon: '📡', t: '무료 와이파이', d: '시내버스와 공원·공공건물 곳곳에서 공공 와이파이를 쓸 수 있어요.' },
       { icon: '🛍', t: '택스 리펀드', d: 'Tax Free 매장을 찾고 쇼핑할 때 여권을 챙기세요.' },
     ],
     note: '2026년 12월 기준 일반 안내입니다. 서비스와 운영시간은 바뀔 수 있으니 공식 사이트에서 확인하세요.',
   },
   ja: {
-    kicker: 'LOCAL LIFE · 旅の必需情報', title: '旅の生活情報をまとめて', lead: '緊急電話、荷物預かり、両替、SIM、薬局の探し方まで。公式サービスは作り直さず、そのままご案内します。',
+    kicker: 'LOCAL LIFE · 旅の必需情報', title: '旅の生活情報をまとめて', lead: '緊急電話、荷物預かり、両替、SIM、薬局の探し方まで。各カードから公式サービスへ直接つながります。',
     urgentT: '保存しておきたい番号',
     urgent: [
       { icon: '☎️', t: '1330 観光通訳案内電話', d: '24時間、英語・日本語・中国語などに対応。通訳も手伝ってくれます。', link: '1330に電話', href: 'tel:1330' },
@@ -160,16 +160,16 @@ export const local: L<{ kicker: string; title: string; lead: string; urgentT: st
       { icon: 'ℹ️', t: '蔚山観光', d: '蔚山市の公式観光サイト。祭り、地図、シティツアーの情報。', link: '蔚山観光', href: 'https://tour.ulsan.go.kr' },
       { icon: '💊', t: '薬局', d: '「약」の看板が目印。夜は閉まる店が多く、コンビニで常備薬が買えます。' },
       { icon: '🏥', t: '病院', d: '緊急時は119。1330で英語対応の病院探しを手伝ってくれます。' },
-      { icon: '🚻', t: 'トイレ', d: '地下鉄駅、百貨店、ほとんどの海水浴場に無料トイレがあります。' },
+      { icon: '🚻', t: 'トイレ', d: '駅、バスターミナル、百貨店、ほとんどの海水浴場に無料トイレがあります。' },
       { icon: '🏪', t: 'コンビニ', d: '24時間営業。軽食、T-moneyチャージ、ATM、常備薬。' },
       { icon: '🧺', t: 'ランドリー', d: 'どのエリアにも遅くまで開くセルフのコインランドリーがあります。' },
-      { icon: '📡', t: '無料Wi-Fi', d: '地下鉄、バス、公共の場所で公共Wi-Fiが使えます。' },
+      { icon: '📡', t: '無料Wi-Fi', d: '市内バスや公園・公共施設の多くで公共Wi-Fiが使えます。' },
       { icon: '🛍', t: '免税', d: 'Tax Freeの店を探し、買い物にはパスポートを持参しましょう。' },
     ],
     note: '2026年12月時点の一般的な案内です。サービスや営業時間は変わるので公式サイトでご確認ください。',
   },
   zh: {
-    kicker: 'LOCAL LIFE · 旅行必备', title: '旅行中的生活信息', lead: '紧急电话、行李寄存、换钱、电话卡和找药店。已经运营得很好的官方服务,我们直接帮你连接。',
+    kicker: 'LOCAL LIFE · 旅行必备', title: '旅行中的生活信息', lead: '紧急电话、行李寄存、换钱、电话卡和找药店。每张卡片都直接链接到官方服务。',
     urgentT: '请保存这些号码',
     urgent: [
       { icon: '☎️', t: '1330 旅游咨询热线', d: '24小时,支持英语、日语、中文等,也能帮忙翻译。', link: '拨打1330', href: 'tel:1330' },
@@ -185,10 +185,10 @@ export const local: L<{ kicker: string; title: string; lead: string; urgentT: st
       { icon: 'ℹ️', t: '蔚山旅游', d: '蔚山市官方旅游网站，有节庆、地图和城市观光巴士信息。', link: '蔚山旅游', href: 'https://tour.ulsan.go.kr' },
       { icon: '💊', t: '药店', d: '找“약”字招牌。很多晚上关门,便利店有常用药。' },
       { icon: '🏥', t: '医院', d: '紧急情况拨打119。1330可以帮你找会说英语的医院。' },
-      { icon: '🚻', t: '洗手间', d: '地铁站、百货商店和大部分海水浴场都有免费洗手间。' },
+      { icon: '🚻', t: '洗手间', d: '火车站、客运站、百货商店和大部分海水浴场都有免费洗手间。' },
       { icon: '🏪', t: '便利店', d: '24小时营业:零食、T-money充值、ATM、常用药。' },
       { icon: '🧺', t: '洗衣', d: '各个街区都有营业到很晚的自助洗衣店。' },
-      { icon: '📡', t: '免费Wi-Fi', d: '地铁、公交和很多公共场所有公共Wi-Fi。' },
+      { icon: '📡', t: '免费Wi-Fi', d: '市内公交和很多公园、公共建筑都有公共Wi-Fi。' },
       { icon: '🛍', t: '退税', d: '找Tax Free商店,购物时带好护照。' },
     ],
     note: '2026年12月的一般信息。服务和营业时间可能变化,请在官网确认。',

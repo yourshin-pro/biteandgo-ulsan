@@ -128,9 +128,9 @@ export const ridePhrases: Group[] = [
   },
   {
     id: 'transit',
-    title: { en: 'Bus & metro', ko: '버스·지하철', ja: 'バス・地下鉄', zh: '公交和地铁' },
+    title: { en: 'Bus & train', ko: '버스·기차', ja: 'バス・電車', zh: '公交和火车' },
     items: [
-      p('이 버스 해운대 가요?', 'i beoseu haeundae gayo?', 'Does this bus go to Haeundae?', 'このバスは海雲台に行きますか?', '这辆公交去海云台吗?'),
+      p('이 버스 대왕암공원 가요?', 'i beoseu daewangam gongwon gayo?', 'Does this bus go to Daewangam Park?', 'このバスは大王岩公園に行きますか?', '这辆公交去大王岩公园吗?'),
       p('어디서 갈아타요?', 'eodiseo garatayo?', 'Where do I transfer?', 'どこで乗り換えますか?', '在哪里换乘?'),
       p('티머니 충전해 주세요', 'timeoni chungjeon hae juseyo', 'Please top up my T-money card', 'T-moneyをチャージしてください', '请帮我给T-money充值'),
       p('다음 역이 어디예요?', 'daeum yeog-i eodiyeyo?', 'What is the next station?', '次の駅はどこですか?', '下一站是哪里?'),

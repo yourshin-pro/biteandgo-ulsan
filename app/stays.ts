@@ -143,7 +143,7 @@ export const stays: Stay[] = [
   { id: 'dalbit-eunhasu-guesthouse', kind: 'home', img: 'photo-1711059985570-4c32ed12a12c',
     name: t('Dalbit Eunhasu Guesthouse', '울산 달빛은하수 게스트하우스', '月光銀河ゲストハウス', '月光银河民宿'), area: t('Nam-gu, near Ulsan Citizens’ Park', '남구, 울산대공원 근처', '南区・蔚山大公園の近く', '南区·蔚山大公园附近'),
     near: t('About 8 min by car from the park; public parking nearby', '공원에서 차로 약 8분, 근처 공영주차장', '公園から車で約8分、近くに公営駐車場', '距公园车程约8分钟，附近有公共停车场'),
-    summary: t('A stylish small guesthouse with a friendly host, rated 9.4 from 61 Yeogi reviews. Great value for solo travellers.', '친절한 호스트의 감성 게스트하우스, 여기어때 후기 61개 평점 9.4. 1인 여행자에게 가성비 최고.', '親切なホストのおしゃれなゲストハウス。Yeogiレビュー61件で評価9.4、一人旅にお得。', '主人热情的小清新民宿，Yeogi 61条评价9.4分，独自旅行超值。'),
+    summary: t('A stylish small guesthouse with a friendly host, rated 9.4 from 61 Yeogi reviews. Good value for solo travellers.', '친절한 호스트의 감성 게스트하우스, 여기어때 후기 61개 평점 9.4. 1인 여행자에게 가성비가 좋아요.', '親切なホストのおしゃれなゲストハウス。Yeogiレビュー61件で評価9.4、一人旅にお得。', '主人热情的小清新民宿，Yeogi 61条评价9.4分，独自旅行超值。'),
     features: [F.parking], price: { amt: 0, cur: 'KRW' }, score: 9.4, rating: '9.4 / 10 (61)', source: 'Yeogi' },
 ];
 
