@@ -13,7 +13,7 @@ export type StudyArea = 'nam' | 'jung' | 'dong' | 'buk' | 'ulju';
 export const studyCats: Record<StudyCat, T4> = {
   uni: L(['University language school', '대학 어학당', '大学の語学堂', '大学语学堂']),
   short: L(['Short programs', '단기 연수', '短期研修', '短期研修']),
-  kiip: L(['KIIP (free, for residents)', '사회통합프로그램 (무료)', '社会統合プログラム(無料)', '社会融合项目(免费)']),
+  kiip: L(['KIIP (for residents)', '사회통합프로그램', '社会統合プログラム', '社会融合项目']),
   community: L(['Community classes', '지역 한국어교실', '地域の韓国語教室', '社区韩语班']),
 };
 
@@ -40,7 +40,7 @@ const KIIP_SUM: S = [
   '法务部的移民社会融合项目，韩语0–4级加韩国社会理解课程。结业后对签证变更、永住和入籍有帮助。',
 ];
 const KIIP_LEN: S = ['Levels run about 100 hours each; weekday, evening and weekend classes vary by centre', '단계별 약 100시간, 평일·야간·주말 반은 기관마다 달라요', '1段階約100時間。平日・夜間・週末クラスは機関により異なります', '每级约100小时，平日、夜间、周末班因机构而异'];
-const KIIP_FEE: S = ['Tuition free (books extra). Apply on Socinet (socinet.go.kr)', '수업료 무료 (교재비 별도). 사회통합정보망(socinet.go.kr)에서 신청', '受講料無料(教材費別)。社会統合情報網(socinet.go.kr)で申請', '学费免费(教材另付)。在社会融合信息网(socinet.go.kr)申请'];
+const KIIP_FEE: S = ['Level 0 free; levels 1–4 ₩100,000 each; level 5 ₩70,000 (PR) or ₩30,000 (naturalisation). Paid on Socinet (socinet.go.kr) before the level test; some people are exempt or get 50% off (e.g. full attendance)', '0단계 무료, 1~4단계 단계당 100,000원, 5단계 70,000원(영주) 또는 30,000원(귀화). 평가 전에 사회통합정보망(socinet.go.kr)에서 납부, 면제·50% 감면 대상 있음 (출석률 100% 등)', '0段階は無料、1〜4段階は各100,000ウォン、5段階は70,000ウォン(永住)または30,000ウォン(帰化)。評価前に社会統合情報網(socinet.go.kr)で納付。免除・50%減免あり(出席率100%など)', '0级免费，1–4级每级100,000韩元，5级70,000韩元(永住)或30,000韩元(入籍)。考试前在社会融合信息网(socinet.go.kr)缴纳，部分人免费或减半(如全勤)'];
 
 const kiip = (id: string, area: StudyArea, img: string, name: S, ko: string, addr: string, phone?: string, note?: S): Study => ({
   id, cat: 'kiip', area, img, name: L(name), ko, who: L(KIIP_WHO), sum: L(KIIP_SUM), length: L(KIIP_LEN), fee: L(KIIP_FEE), addr, phone, note: note && L(note),
@@ -160,8 +160,8 @@ export const studyCopy: Record<'en' | 'ko' | 'ja' | 'zh', {
 }> = {
   en: {
     kicker: 'STUDY · Learn Korean in Ulsan', title: 'Korean classes in Ulsan, in one place',
-    lead: '14 options checked in December 2026: the University of Ulsan language school, summer programs, the free government KIIP course at 9 centres, and community classes for workers and families.',
-    trust: ['Fees and contacts from official pages', 'Free options for residents', 'Help in your language'],
+    lead: '14 options checked in December 2026: the University of Ulsan language school, summer programs, the government KIIP course at 9 centres (₩100,000 a level, level 0 free), and community classes for workers and families.',
+    trust: ['Fees and contacts from official pages', 'Low-cost options for residents', 'Help in your language'],
     all: 'All', areaAll: 'All areas', who: 'For', length: 'Schedule', fee: 'Fee', where: 'Where', call: 'Call', site: 'Official page', map: 'Map',
     count: (n) => `${n} courses`, note: 'Not partners yet. Check dates and fees with each school before you apply.',
     howT: 'How matching works',
@@ -173,12 +173,12 @@ export const studyCopy: Record<'en' | 'ko' | 'ja' | 'zh', {
     ask: 'Ask about this course', formT: 'Find my Korean course', formName: 'Your name', formContact: 'Email or WhatsApp / KakaoTalk ID', formWhen: 'When do you want to start?', formGoal: 'Goal',
     formGoals: ['University in Korea', 'Work / living in Ulsan', 'Short trip + lessons', 'TOPIK test'], send: 'Send request', close: 'Close',
     done: 'Request ready', doneBody: 'On the live site this goes to our team, who reply within a day. In this preview nothing is sent.',
-    kiipT: 'What is KIIP?', kiipD: 'The Korean Immigration & Integration Program (사회통합프로그램) is the Ministry of Justice’s free Korean course for registered residents. Sign up on socinet.go.kr, take the placement test, then pick a centre below.',
+    kiipT: 'What is KIIP?', kiipD: 'The Korean Immigration & Integration Program (사회통합프로그램) is the Ministry of Justice’s Korean course for registered residents. Since 2025 levels 1–4 cost ₩100,000 each and level 0 is free. Sign up on socinet.go.kr, take the placement test, then pick a centre below.',
   },
   ko: {
     kicker: 'STUDY · 울산에서 한국어 배우기', title: '울산 한국어 과정, 한곳에서 비교',
-    lead: '2026년 12월 기준으로 14곳을 확인했어요. 울산대 어학당, 여름 단기 연수, 9개 기관의 무료 사회통합프로그램, 근로자·가족을 위한 지역 한국어교실까지.',
-    trust: ['공식 페이지 기준 학비·연락처', '체류 외국인 무료 과정', '내 언어로 상담'],
+    lead: '2026년 12월 기준으로 14곳을 확인했어요. 울산대 어학당, 여름 단기 연수, 9개 기관의 사회통합프로그램(단계당 10만 원, 0단계 무료), 근로자·가족을 위한 지역 한국어교실까지.',
+    trust: ['공식 페이지 기준 학비·연락처', '체류 외국인 저렴한 과정', '내 언어로 상담'],
     all: '전체', areaAll: '전체 지역', who: '대상', length: '일정', fee: '비용', where: '위치', call: '전화', site: '공식 페이지', map: '지도',
     count: (n) => `${n}개 과정`, note: '아직 제휴 전이에요. 신청 전에 각 기관에 일정과 비용을 꼭 확인하세요.',
     howT: '매칭은 이렇게 해요',
@@ -190,12 +190,12 @@ export const studyCopy: Record<'en' | 'ko' | 'ja' | 'zh', {
     ask: '이 과정 문의', formT: '나에게 맞는 한국어 과정 찾기', formName: '이름', formContact: '이메일 또는 왓츠앱 / 카카오톡 ID', formWhen: '언제 시작하고 싶어요?', formGoal: '목표',
     formGoals: ['한국 대학 진학', '울산 취업·생활', '짧은 여행 + 수업', 'TOPIK 시험'], send: '요청 보내기', close: '닫기',
     done: '요청이 준비됐어요', doneBody: '실제 사이트에서는 저희 팀에 전달되고 하루 안에 답장해요. 미리보기에서는 아무것도 전송되지 않아요.',
-    kiipT: '사회통합프로그램(KIIP)이란?', kiipD: '외국인등록을 한 체류 외국인을 위한 법무부 무료 한국어 과정이에요. 사회통합정보망(socinet.go.kr)에 가입하고 사전평가를 본 뒤 아래 기관 중 한 곳을 고르면 돼요.',
+    kiipT: '사회통합프로그램(KIIP)이란?', kiipD: '외국인등록을 한 체류 외국인을 위한 법무부 한국어 과정이에요. 2025년부터 1~4단계는 단계당 10만 원, 0단계는 무료예요. 사회통합정보망(socinet.go.kr)에 가입하고 사전평가를 본 뒤 아래 기관 중 한 곳을 고르면 돼요.',
   },
   ja: {
     kicker: 'STUDY · 蔚山で韓国語を学ぶ', title: '蔚山の韓国語コースをまとめて比較',
-    lead: '2026年12月時点で14件を確認。蔚山大学の語学堂、夏の短期研修、9機関の無料の社会統合プログラム、労働者・家族向けの地域教室まで。',
-    trust: ['公式ページの学費・連絡先', '在留外国人は無料コースあり', 'あなたの言語で相談'],
+    lead: '2026年12月時点で14件を確認。蔚山大学の語学堂、夏の短期研修、9機関の社会統合プログラム(1段階10万ウォン、0段階無料)、労働者・家族向けの地域教室まで。',
+    trust: ['公式ページの学費・連絡先', '在留外国人向けの低価格コース', 'あなたの言語で相談'],
     all: 'すべて', areaAll: '全エリア', who: '対象', length: '日程', fee: '費用', where: '場所', call: '電話', site: '公式ページ', map: '地図',
     count: (n) => `${n}件`, note: 'まだ提携前です。申し込む前に各機関で日程と費用を確認してください。',
     howT: 'マッチングの流れ',
@@ -207,12 +207,12 @@ export const studyCopy: Record<'en' | 'ko' | 'ja' | 'zh', {
     ask: 'このコースについて問い合わせ', formT: '自分に合う韓国語コースを探す', formName: 'お名前', formContact: 'メールまたはWhatsApp / LINE / KakaoTalk ID', formWhen: 'いつから始めたいですか?', formGoal: '目的',
     formGoals: ['韓国の大学進学', '蔚山での仕事・生活', '短期旅行+レッスン', 'TOPIK試験'], send: '送信', close: '閉じる',
     done: 'リクエストの準備ができました', doneBody: '実際のサイトではチームに届き、1日以内に返信します。プレビューでは何も送信されません。',
-    kiipT: '社会統合プログラム(KIIP)とは?', kiipD: '外国人登録をした在留外国人向けの法務部の無料韓国語課程です。socinet.go.krで登録し、事前評価を受けてから下の機関を選びます。',
+    kiipT: '社会統合プログラム(KIIP)とは?', kiipD: '外国人登録をした在留外国人向けの法務部の韓国語課程です。2025年から1〜4段階は各10万ウォン、0段階は無料。socinet.go.krで登録し、事前評価を受けてから下の機関を選びます。',
   },
   zh: {
     kicker: 'STUDY · 在蔚山学韩语', title: '蔚山韩语课程，一页比较',
-    lead: '截至2026年12月核实14个选择：蔚山大学语学堂、夏季短期项目、9家机构的免费社会融合项目，以及面向劳工和家庭的社区韩语班。',
-    trust: ['学费和联系方式来自官方页面', '在韩居民有免费课程', '用你的语言咨询'],
+    lead: '截至2026年12月核实14个选择：蔚山大学语学堂、夏季短期项目、9家机构的社会融合项目(每级10万韩元，0级免费)，以及面向劳工和家庭的社区韩语班。',
+    trust: ['学费和联系方式来自官方页面', '面向在韩居民的平价课程', '用你的语言咨询'],
     all: '全部', areaAll: '全部区域', who: '对象', length: '时间', fee: '费用', where: '地点', call: '电话', site: '官方页面', map: '地图',
     count: (n) => `${n}个课程`, note: '尚未合作。申请前请向各机构确认日程和费用。',
     howT: '匹配流程',
@@ -224,6 +224,6 @@ export const studyCopy: Record<'en' | 'ko' | 'ja' | 'zh', {
     ask: '咨询这个课程', formT: '找适合我的韩语课程', formName: '姓名', formContact: '邮箱或WhatsApp / 微信 / KakaoTalk ID', formWhen: '想什么时候开始?', formGoal: '目标',
     formGoals: ['在韩国读大学', '在蔚山工作生活', '短期旅行+上课', 'TOPIK考试'], send: '发送', close: '关闭',
     done: '请求已准备好', doneBody: '正式网站会发给我们团队，一天内回复。预览版不会发送任何内容。',
-    kiipT: '什么是社会融合项目(KIIP)?', kiipD: '法务部为已登录外国人提供的免费韩语课程。在socinet.go.kr注册并参加分级考试后，从下面的机构中选择。',
+    kiipT: '什么是社会融合项目(KIIP)?', kiipD: '法务部为已登录外国人提供的韩语课程。2025年起1–4级每级10万韩元，0级免费。在socinet.go.kr注册并参加分级考试后，从下面的机构中选择。',
   },
 };
