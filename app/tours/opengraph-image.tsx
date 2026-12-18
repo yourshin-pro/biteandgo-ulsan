@@ -6,5 +6,5 @@ export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
 export default function Image() {
-  return ogCard({ theme: 'ulsan', photo: "photo-1568430462989-44163eb1752f", focus: '50% 50%', kicker: "울산 투어 & 체험", title: "Tours & day trips", sub: "고래마을부터 영남알프스까지" });
+  return ogCard({ theme: 'ulsan', photo: "photo-1568430462989-44163eb1752f", focus: '50% 50%', script: "Let's explore", hook: "고래 보러 장생포 가자", gate: 'GO' });
 }

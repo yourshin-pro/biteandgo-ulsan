@@ -6,5 +6,5 @@ export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
 export default function Image() {
-  return ogCard({ theme: 'ulsan', photo: "photo-1544011527-fcef363fb7ac", focus: '50% 50%', kicker: "울산 교통 가이드", title: "Getting around Ulsan", sub: "택시 카드 · 버스 · KTX 한눈에" });
+  return ogCard({ theme: 'ulsan', photo: "photo-1544011527-fcef363fb7ac", focus: '50% 50%', script: "Getting around", hook: "택시 · 버스 · KTX 한눈에", gate: 'RIDE' });
 }
