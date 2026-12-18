@@ -33,7 +33,7 @@ export const areas: Area[] = [
 
 export const stayTypes: { id: string; now: boolean; name: T4; d: T4 }[] = [
   { id: 'hotel', now: true, name: { en: 'Hotel', ko: '호텔', ja: 'ホテル', zh: '酒店' }, d: { en: 'Tourist & business hotels', ko: '관광호텔·비즈니스호텔', ja: '観光・ビジネスホテル', zh: '观光及商务酒店' } },
-  { id: 'motel', now: false, name: { en: 'Budget motel', ko: '가성비 모텔', ja: '格安モーテル', zh: '平价汽车旅馆' }, d: { en: 'Clean rooms near the metro', ko: '역 근처 깔끔한 객실', ja: '駅近の清潔な客室', zh: '地铁站附近的干净房间' } },
+  { id: 'motel', now: false, name: { en: 'Budget motel', ko: '가성비 모텔', ja: '格安モーテル', zh: '平价汽车旅馆' }, d: { en: 'Clean rooms near stations and terminals', ko: '역·터미널 근처 깔끔한 객실', ja: '駅・ターミナル近くの清潔な客室', zh: '车站和客运站附近的干净房间' } },
   { id: 'hostel', now: true, name: { en: 'Hostel', ko: '호스텔', ja: 'ホステル', zh: '青年旅舍' }, d: { en: 'Backpackers & solo travellers', ko: '배낭여행·1인 여행', ja: 'バックパッカー・一人旅', zh: '背包客·独自旅行' } },
   { id: 'residence', now: false, name: { en: 'Residence', ko: '레지던스', ja: 'レジデンス', zh: '公寓式酒店' }, d: { en: 'Licensed serviced apartments', ko: '합법 등록 생활숙박시설', ja: '登録済みのサービスアパート', zh: '合法登记的服务式公寓' } },
   { id: 'local-home', now: true, name: { en: 'Local home', ko: '도시민박', ja: '民泊', zh: '民宿' }, d: { en: 'Registered homestays for foreign guests', ko: '외국인관광 도시민박업', ja: '外国人観光向け登録民泊', zh: '登记的外国游客民宿' } },
