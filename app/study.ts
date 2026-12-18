@@ -160,7 +160,7 @@ export const studyCopy: Record<'en' | 'ko' | 'ja' | 'zh', {
 }> = {
   en: {
     kicker: 'STUDY · Learn Korean in Ulsan', title: 'Korean classes in Ulsan, in one place',
-    lead: '14 options checked in December 2026: the University of Ulsan language school, summer programs, the free government KIIP course at 8 centres, and community classes for workers and families.',
+    lead: '14 options checked in December 2026: the University of Ulsan language school, summer programs, the free government KIIP course at 9 centres, and community classes for workers and families.',
     trust: ['Fees and contacts from official pages', 'Free options for residents', 'Help in your language'],
     all: 'All', areaAll: 'All areas', who: 'For', length: 'Schedule', fee: 'Fee', where: 'Where', call: 'Call', site: 'Official page', map: 'Map',
     count: (n) => `${n} courses`, note: 'Not partners yet. Check dates and fees with each school before you apply.',
@@ -177,7 +177,7 @@ export const studyCopy: Record<'en' | 'ko' | 'ja' | 'zh', {
   },
   ko: {
     kicker: 'STUDY · 울산에서 한국어 배우기', title: '울산 한국어 과정, 한곳에서 비교',
-    lead: '2026년 12월 기준으로 14곳을 확인했어요. 울산대 어학당, 여름 단기 연수, 8개 기관의 무료 사회통합프로그램, 근로자·가족을 위한 지역 한국어교실까지.',
+    lead: '2026년 12월 기준으로 14곳을 확인했어요. 울산대 어학당, 여름 단기 연수, 9개 기관의 무료 사회통합프로그램, 근로자·가족을 위한 지역 한국어교실까지.',
     trust: ['공식 페이지 기준 학비·연락처', '체류 외국인 무료 과정', '내 언어로 상담'],
     all: '전체', areaAll: '전체 지역', who: '대상', length: '일정', fee: '비용', where: '위치', call: '전화', site: '공식 페이지', map: '지도',
     count: (n) => `${n}개 과정`, note: '아직 제휴 전이에요. 신청 전에 각 기관에 일정과 비용을 꼭 확인하세요.',
@@ -194,7 +194,7 @@ export const studyCopy: Record<'en' | 'ko' | 'ja' | 'zh', {
   },
   ja: {
     kicker: 'STUDY · 蔚山で韓国語を学ぶ', title: '蔚山の韓国語コースをまとめて比較',
-    lead: '2026年12月時点で14件を確認。蔚山大学の語学堂、夏の短期研修、8機関の無料の社会統合プログラム、労働者・家族向けの地域教室まで。',
+    lead: '2026年12月時点で14件を確認。蔚山大学の語学堂、夏の短期研修、9機関の無料の社会統合プログラム、労働者・家族向けの地域教室まで。',
     trust: ['公式ページの学費・連絡先', '在留外国人は無料コースあり', 'あなたの言語で相談'],
     all: 'すべて', areaAll: '全エリア', who: '対象', length: '日程', fee: '費用', where: '場所', call: '電話', site: '公式ページ', map: '地図',
     count: (n) => `${n}件`, note: 'まだ提携前です。申し込む前に各機関で日程と費用を確認してください。',
@@ -211,7 +211,7 @@ export const studyCopy: Record<'en' | 'ko' | 'ja' | 'zh', {
   },
   zh: {
     kicker: 'STUDY · 在蔚山学韩语', title: '蔚山韩语课程，一页比较',
-    lead: '截至2026年12月核实14个选择：蔚山大学语学堂、夏季短期项目、8家机构的免费社会融合项目，以及面向劳工和家庭的社区韩语班。',
+    lead: '截至2026年12月核实14个选择：蔚山大学语学堂、夏季短期项目、9家机构的免费社会融合项目，以及面向劳工和家庭的社区韩语班。',
     trust: ['学费和联系方式来自官方页面', '在韩居民有免费课程', '用你的语言咨询'],
     all: '全部', areaAll: '全部区域', who: '对象', length: '时间', fee: '费用', where: '地点', call: '电话', site: '官方页面', map: '地图',
     count: (n) => `${n}个课程`, note: '尚未合作。申请前请向各机构确认日程和费用。',

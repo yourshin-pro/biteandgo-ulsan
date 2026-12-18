@@ -9,6 +9,7 @@ import { Footer, Header } from './Chrome';
 import { dict, photo, photos } from './i18n';
 import { GoAISearch, askGoAI } from './goai/GoAI';
 import { useLang } from './useLang';
+import { studyCats, type StudyCat } from './study';
 import { SvcIcon, Wave, svc, tagline } from './brand';
 import './home.css';
 
@@ -41,11 +42,19 @@ const areaNote = {
 };
 
 const studyHome = {
-  en: { t: 'Learn Korean in Ulsan', d: 'University courses, summer programs and free classes for residents, compared in one place. Tell us your plan and we’ll match you with a school.', cta: 'See Korean courses' },
-  ko: { t: '울산에서 한국어 배우기', d: '대학 어학당, 여름 단기 연수, 체류 외국인 무료 수업까지 한곳에서 비교해요. 계획을 알려 주시면 맞는 학교를 찾아 드려요.', cta: '한국어 과정 보기' },
-  ja: { t: '蔚山で韓国語を学ぶ', d: '大学の語学堂、夏の短期研修、在留外国人向けの無料クラスをまとめて比較。計画を教えてくだされば合う学校をご紹介します。', cta: '韓国語コースを見る' },
-  zh: { t: '在蔚山学韩语', d: '大学语学堂、夏季短期项目和面向在韩居民的免费课程，一页比较。告诉我们你的计划，我们帮你匹配学校。', cta: '查看韩语课程' },
+  en: { t: 'Learn Korean in Ulsan', d: 'University courses, summer programs and free classes for residents, compared in one place. Tell us your plan and we’ll match you with a school.', cta: 'See all courses' },
+  ko: { t: '울산에서 한국어 배우기', d: '대학 어학당, 여름 단기 연수, 체류 외국인 무료 수업까지 한곳에서 비교해요. 계획을 알려 주시면 맞는 학교를 찾아 드려요.', cta: '전체 과정 보기' },
+  ja: { t: '蔚山で韓国語を学ぶ', d: '大学の語学堂、夏の短期研修、在留外国人向けの無料クラスをまとめて比較。計画を教えてくだされば合う学校をご紹介します。', cta: 'すべて見る' },
+  zh: { t: '在蔚山学韩语', d: '大学语学堂、夏季短期项目和面向在韩居民的免费课程，一页比较。告诉我们你的计划，我们帮你匹配学校。', cta: '查看全部课程' },
 };
+
+// STUDY cards under the neighbourhoods: one card per course type, each opens /study filtered.
+const studyCards: { k: StudyCat; icon: string; img: string; d: Record<'en' | 'ko' | 'ja' | 'zh', string> }[] = [
+  { k: 'uni', icon: '🎓', img: 'photo-1777731476530-bd4e64645d16', d: { en: 'University of Ulsan · from ₩560,000 a term', ko: '울산대 어학당 · 학기당 56만 원부터', ja: '蔚山大学 · 1学期56万ウォン〜', zh: '蔚山大学 · 每学期56万韩元起' } },
+  { k: 'short', icon: '☀️', img: 'photo-1625640776489-4186592c6f00', d: { en: 'Two-week summer courses with culture trips', ko: '문화 체험이 함께하는 2주 여름 과정', ja: '文化体験つき2週間の夏期講座', zh: '含文化体验的两周夏季课程' } },
+  { k: 'kiip', icon: '🆓', img: 'photo-1541829070764-84a7d30dd3f3', d: { en: 'Free government course at 9 centres', ko: '9개 기관 무료 정부 과정', ja: '9機関の無料の政府課程', zh: '9家机构的免费政府课程' } },
+  { k: 'community', icon: '🤝', img: 'photo-1629642621587-9947ce328799', d: { en: 'Evening and family classes near you', ko: '가까운 야간반·가족센터 수업', ja: '近くの夜間・家族センター教室', zh: '附近的夜间班和家庭中心课程' } },
+];
 
 const areaAll = { en: 'See all of LOCAL', ko: 'LOCAL 전체 보기', ja: 'LOCALをすべて見る', zh: '查看全部 LOCAL' };
 
@@ -128,6 +137,25 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="h-band" id="study">
+          <h2>
+            <Link href="/study" style={{ color: 'inherit', textDecoration: 'none' }}>
+              {studyHome[lang].t}{' '}
+              <span style={{ fontSize: '.6em', fontWeight: 700, color: 'var(--coral, #FF6B57)', whiteSpace: 'nowrap', verticalAlign: 'middle' }}>{studyHome[lang].cta} →</span>
+            </Link>
+          </h2>
+          <p className="note" style={{ marginTop: -12 }}>{studyHome[lang].d}</p>
+          <div className="h-areas">
+            {studyCards.map((x) => (
+              <Link key={x.k} className="h-area" href={`/study?cat=${x.k}#list`}>
+                <img src={photo(x.img, 600)} alt="" loading="lazy" />
+                <b>{x.icon} {tx(studyCats[x.k], lang)}</b>
+                <span>{x.d[lang]}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
         <section className="h-band h-ai" id="ai">
           <div>
             <p className="h-kick">✨ GO AI</p>
@@ -149,17 +177,6 @@ export default function HomePage() {
               <li key={x.k}><span>0{i + 1}</span><b>{x.k}</b><p>{x.v}</p></li>
             ))}
           </ul>
-        </section>
-
-        <section className="h-band" id="study">
-          <div className="h-partner h-study">
-            <div>
-              <p className="h-kick">📚 STUDY</p>
-              <h2>{studyHome[lang].t}</h2>
-              <p>{studyHome[lang].d}</p>
-            </div>
-            <Link className="btn go" href="/study">{studyHome[lang].cta}</Link>
-          </div>
         </section>
 
         <section className="h-band" id="partners">

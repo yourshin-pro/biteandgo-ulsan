@@ -18,9 +18,11 @@ export default function StudyPage() {
   const [open, setOpen] = useState<Study | 'any' | null>(null);
   const shown = studies.filter((x) => (cat === 'all' || x.cat === cat) && (area === 'all' || x.area === area));
   useEffect(() => {
-    const q = new URLSearchParams(window.location.search).get('ask');
-    const s = studies.find((x) => x.id === q);
+    const sp = new URLSearchParams(window.location.search);
+    const s = studies.find((x) => x.id === sp.get('ask'));
     if (s) setOpen(s);
+    const k = sp.get('cat') as StudyCat | null;
+    if (k && k in studyCats) setCat(k);
   }, []);
 
   return (
