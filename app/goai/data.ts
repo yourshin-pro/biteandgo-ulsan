@@ -9,6 +9,7 @@ import { tourAreas, tourCats, tours } from '../tours-all';
 import { spotAreas, spots } from '../spots-all';
 import { rideCats, rides } from '../rides';
 import { studies, studyAreas, studyCats } from '../study';
+import { evAreas, events } from '../events';
 
 export type Kind = 'bite' | 'stay' | 'tour' | 'spot' | 'event' | 'ride' | 'shop' | 'pass' | 'study';
 export type ActKind = 'ask' | 'reserve' | 'buy' | 'call';
@@ -102,6 +103,11 @@ function build(): Doc[] {
   for (const r of rides) out.push(mk({
     kind: 'ride', id: r.id, title: r.name, sub: rideCats[r.cat], blurb: cut(r.sum), img: img(r.img), href: `/ride#${r.id}`,
     extra: `${all(r.board, r.fare, r.hours, r.tip, ...r.steps)} ${r.place ?? ''} ${r.cat} ${kindWord.ride}`,
+  }));
+  for (const e of events) out.push(mk({
+    kind: 'event', id: e.id, title: e.title, sub: evAreas[e.area], blurb: cut(e.sum), img: img(e.img), href: `/events/${e.id}`,
+    start: e.start, end: e.end,
+    extra: `${all(e.place, e.hours, ...e.prog, e.tip)} ${e.ko ?? ''} ${kindWord.event}`,
   }));
   for (const x of studies) out.push(mk({
     kind: 'study', id: x.id, title: x.name,

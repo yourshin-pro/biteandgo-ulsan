@@ -1,0 +1,53 @@
+/* Festivals & events (home cards, /events list, /events/[id] detail) */
+.ev-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 18px; margin-top: 16px; }
+.ev-card { background: var(--card); border: 1.5px solid var(--line); border-radius: 22px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; scroll-margin-top: 90px; }
+.ev-card.past { opacity: .72; }
+.ev-ph { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; }
+.ev-ph img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.ev-card:hover .ev-ph img { transform: scale(1.04); }
+.ev-st { position: absolute; top: 12px; left: 12px; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 800; color: #fff; background: var(--teal, #19B6B2); }
+.ev-st.on { background: var(--coral, #FF6B57); }
+.ev-st.past { background: #6b6460; }
+.ev-st.inline { position: static; display: inline-block; vertical-align: middle; margin-right: 6px; }
+.ev-date { position: absolute; right: 12px; bottom: 12px; background: rgba(20,18,16,.78); color: #fff; border-radius: 10px; padding: 4px 10px; font-size: 14px; font-weight: 700; }
+.ev-body { padding: 16px 18px 18px; display: grid; gap: 8px; align-content: start; }
+.ev-area { margin: 0; font-size: 13px; font-weight: 700; color: var(--coral, #FF6B57); }
+.ev-body h2 { font-size: 20px; line-height: 1.3; margin: 0; }
+.ev-body h2 a { color: inherit; text-decoration: none; }
+.ev-sum { color: var(--mute); margin: 0; font-size: 15px; }
+.ev-body dl, .ev-facts { margin: 0; display: grid; gap: 6px; border-top: 1.5px solid var(--line); padding-top: 10px; }
+.ev-body dl div, .ev-facts div { display: grid; grid-template-columns: 64px 1fr; gap: 8px; }
+.ev-body dt, .ev-facts dt { font-size: 13px; color: var(--mute); }
+.ev-body dd, .ev-facts dd { margin: 0; font-weight: 600; font-size: 14px; }
+.ev-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 6px; }
+.ev-note { margin-top: 20px; }
+.ev-detail { max-width: 880px; display: grid; gap: 16px; }
+.ev-facts { border: 1.5px solid var(--line); border-radius: 18px; padding: 16px; background: var(--card); }
+.ev-facts div { grid-template-columns: 88px 1fr; }
+.ev-facts dd { font-size: 16px; }
+.ev-prog ol { font-size: 1rem; gap: 6px; }
+.ev-pager { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: stretch; margin-top: 8px; }
+.ev-pager a { border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 14px; text-decoration: none; color: var(--ink); font-size: 13px; display: grid; gap: 2px; background: var(--card); }
+.ev-pager a b { font-size: 15px; }
+.ev-pager .nx { text-align: right; }
+.ev-pager .ev-all { align-content: center; font-weight: 700; color: var(--coral, #FF6B57); }
+.ev-more-t { margin-top: 12px; }
+.ev-mini .h-area { min-height: 180px; }
+.ev-mini .h-area b { font-size: 17px; }
+/* home cards */
+.h-area .ev-pill { position: absolute; top: 12px; left: 12px; font-style: normal; border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 800; background: var(--coral, #FF6B57); color: #fff; }
+.h-area .ev-pill.soon { background: var(--teal, #19B6B2); }
+.h-events .h-area b { font-size: 18px; line-height: 1.3; }
+@media (max-width: 640px) {
+  .ev-pager { grid-template-columns: 1fr 1fr; }
+  .ev-pager .ev-all { grid-column: 1 / -1; order: 3; text-align: center; }
+}
+
+/* Every-year calendar (Ulsan) */
+.ev-year { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px; margin-top: 12px; }
+.ev-yr { display: grid; gap: 4px; align-content: start; padding: 16px; border-radius: 18px; background: var(--card); border: 1.5px solid var(--line); color: var(--ink); text-decoration: none; }
+.ev-yr:hover { border-color: var(--coral, #FF6B57); }
+.ev-yr .m { justify-self: start; font-size: 12px; font-weight: 800; color: #fff; padding: 2px 10px; border-radius: 999px; background: linear-gradient(90deg, #FF6B57, #FFB547); }
+.ev-yr b { font-size: 17px; }
+.ev-yr small { color: var(--mute); }
+.ev-yr p { margin: 0; font-size: 14px; color: var(--mute); }

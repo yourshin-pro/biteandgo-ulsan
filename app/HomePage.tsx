@@ -10,6 +10,9 @@ import { dict, photo, photos } from './i18n';
 import { GoAISearch, askGoAI } from './goai/GoAI';
 import { useLang } from './useLang';
 import { studyCats, type StudyCat } from './study';
+import { evAreas, evCopy, evDates, evStatus, homeEvents } from './events';
+import { useToday } from './events/useToday';
+import './events/events.css';
 import { SvcIcon, Wave, svc, tagline } from './brand';
 import './home.css';
 
@@ -63,6 +66,8 @@ export default function HomePage() {
   const t = dict[lang];
   const h2 = home2[lang];
   const sv = svc[lang];
+  const ec = evCopy[lang];
+  const today = useToday();
   const [slide, setSlide] = useState(0);
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -115,6 +120,29 @@ export default function HomePage() {
             <Link href="/study">📚 STUDY</Link>
             <a href="#top" onClick={(e) => { e.preventDefault(); askGoAI(''); }}>✨ {h2.quick.ai}</a>
             <Link href="/help">💬 {h2.quick.help}</Link>
+          </div>
+        </section>
+
+        <section className="h-band h-events">
+          <h2>
+            <Link href="/events" style={{ color: 'inherit', textDecoration: 'none' }}>
+              {ec.homeT}{' '}
+              <span style={{ fontSize: '.6em', fontWeight: 700, color: 'var(--coral, #FF6B57)', whiteSpace: 'nowrap', verticalAlign: 'middle' }}>{ec.all} →</span>
+            </Link>
+          </h2>
+          <p className="note" style={{ marginTop: -12 }}>{ec.homeNote}</p>
+          <div className="h-areas">
+            {homeEvents(today).map((e) => {
+              const st = evStatus(e, today);
+              return (
+                <Link key={e.id} className="h-area" href={`/events/${e.id}`}>
+                  <img src={photo(e.img, 600)} alt="" loading="lazy" />
+                  <i className={`ev-pill ${st}`}>{ec.st[st]}</i>
+                  <b>{e.icon} {tx(e.title, lang)}</b>
+                  <span>{evDates(e, lang)} · {tx(evAreas[e.area], lang).split(' · ')[0]}</span>
+                </Link>
+              );
+            })}
           </div>
         </section>
 
